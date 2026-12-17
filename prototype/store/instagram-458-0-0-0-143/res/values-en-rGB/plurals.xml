@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">A task needs your review</item>
+        <item quantity="other">%1$d tasks need to be reviewed</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d task needs review</item>
+        <item quantity="other">%1$d tasks need to be reviewed</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">Fare options: %1$d traveller</item>
+        <item quantity="other">Fare options: %1$d travellers</item>
+    </plurals>
+    <plurals name="hatch_flight_results_travelers">
+        <item quantity="one">%1$d traveller</item>
+        <item quantity="other">%1$d travellers</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Free returns for %1$d d</item>
+        <item quantity="other">Free returns for %1$d days</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="other">%1$s km included</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="other">+%1$d more</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Every %1$d sec</item>
+        <item quantity="other">Every %1$d seconds</item>
+    </plurals>
+</resources>

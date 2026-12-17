@@ -1,0 +1,213 @@
+.class public final LX/0OLY;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Etm;
+
+
+# instance fields
+.field public final A00:Landroid/content/Context;
+
+.field public final A01:LX/07Ab;
+
+.field public final A02:LX/0Mar;
+
+.field public final A03:LX/0FMN;
+
+.field public final A04:LX/0FMn;
+
+.field public final A05:LX/0OCX;
+
+.field public final A06:LX/0VUU;
+
+.field public final A07:Lkotlin/jvm/functions/Function1;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;LX/0C6e;Lcom/instagram/common/session/UserSession;LX/0rbt;LX/0VUU;Lkotlin/jvm/functions/Function1;)V
+    .locals 10
+
+    move-object v6, p3
+
+    invoke-static {p3, p2, p5}, LX/0066;->A1O(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    move-object v4, p1
+
+    invoke-static {p1}, LX/019I;->A0R(Ljava/lang/Object;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p5, p0, LX/0OLY;->A06:LX/0VUU;
+
+    iput-object p1, p0, LX/0OLY;->A00:Landroid/content/Context;
+
+    move-object/from16 v0, p6
+
+    iput-object v0, p0, LX/0OLY;->A07:Lkotlin/jvm/functions/Function1;
+
+    new-instance v2, LX/0FHn;
+
+    invoke-direct {v2, p2, p3, p4, v0}, LX/0FHn;-><init>(LX/0C6e;Lcom/instagram/common/session/UserSession;LX/0rbt;Lkotlin/jvm/functions/Function1;)V
+
+    new-instance v0, LX/0XnT;
+
+    invoke-direct {v0, p1, p3}, LX/0XnT;-><init>(Landroid/content/Context;LX/0dAN;)V
+
+    new-instance v7, LX/0FHo;
+
+    invoke-direct {v7, v2}, LX/0FHo;-><init>(LX/0FHn;)V
+
+    iput-object v7, p0, LX/0OLY;->A02:LX/0Mar;
+
+    invoke-static {p3}, LX/06tG;->A00(Lcom/instagram/common/session/UserSession;)LX/06tG;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/06tG;->A02()LX/02tw;
+
+    move-result-object v5
+
+    new-instance v9, LX/00R1;
+
+    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p3}, LX/00PN;->A00(Lcom/instagram/common/session/UserSession;)LX/00PN;
+
+    move-result-object v8
+
+    new-instance v3, LX/0FMN;
+
+    invoke-direct/range {v3 .. v9}, LX/0FMN;-><init>(Landroid/content/Context;LX/02tw;Lcom/instagram/common/session/UserSession;LX/0Mar;LX/00PN;LX/00R1;)V
+
+    iput-object v3, p0, LX/0OLY;->A03:LX/0FMN;
+
+    new-instance v1, LX/0OCX;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v2, v1, LX/0OCX;->A00:LX/0FHn;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v1, p0, LX/0OLY;->A05:LX/0OCX;
+
+    new-instance v0, LX/0FMn;
+
+    invoke-direct {v0, p3}, LX/0FMn;-><init>(Lcom/instagram/common/session/UserSession;)V
+
+    iput-object v0, p0, LX/0OLY;->A04:LX/0FMn;
+
+    new-instance v0, LX/07Ab;
+
+    invoke-direct {v0}, LX/07Ab;-><init>()V
+
+    iput-object v0, p0, LX/0OLY;->A01:LX/07Ab;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ACB(LX/0Tlm;LX/0Qlo;)V
+    .locals 5
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/019I;->A0Y(Ljava/lang/Object;)V
+
+    invoke-interface {p1}, LX/0TA2;->CBD()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v4, "Required value was null."
+
+    if-eqz v0, :cond_1
+
+    new-instance v3, LX/02rD;
+
+    invoke-direct {v3, v0, p1, p2}, LX/02rD;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    iget-object v0, p0, LX/0OLY;->A05:LX/0OCX;
+
+    invoke-virtual {v3, v0}, LX/02rD;->A01(LX/0QlA;)V
+
+    iget-object v0, p0, LX/0OLY;->A03:LX/0FMN;
+
+    invoke-virtual {v3, v0}, LX/02rD;->A01(LX/0QlA;)V
+
+    iget-object v0, p0, LX/0OLY;->A04:LX/0FMn;
+
+    invoke-virtual {v3, v0}, LX/02rD;->A01(LX/0QlA;)V
+
+    iget-object v2, p0, LX/0OLY;->A01:LX/07Ab;
+
+    invoke-interface {p1}, LX/0TA2;->CBD()Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v3}, LX/02rD;->A00()LX/02rE;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0, v1}, LX/07Ab;->ADw(LX/02rE;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    invoke-static {v4}, LX/000H;->A0U(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_1
+    invoke-static {v4}, LX/000H;->A0U(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final Gsj(Landroid/view/View;LX/0Tlm;)V
+    .locals 3
+
+    invoke-static {p2}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {p1}, LX/019I;->A0Y(Ljava/lang/Object;)V
+
+    iget-object v0, p0, LX/0OLY;->A06:LX/0VUU;
+
+    invoke-interface {v0}, LX/0VUU;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/08tr;
+
+    iget-object v1, p0, LX/0OLY;->A01:LX/07Ab;
+
+    invoke-interface {p2}, LX/0TA2;->CBD()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v1, v0}, LX/07Ab;->Dxn(Ljava/lang/String;)LX/02rE;
+
+    move-result-object v0
+
+    invoke-virtual {v2, p1, v0}, LX/08tr;->A09(Landroid/view/View;LX/02rE;)V
+
+    return-void
+
+    :cond_0
+    invoke-static {}, LX/000H;->A0T()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

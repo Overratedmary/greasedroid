@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_RENAMED_0x7f130003">Magaalo</string>
+    <string name="APKTOOL_RENAMED_0x7f130006">Guriga/nambarka qolka (ikhtiyaari ah)</string>
+    <string name="APKTOOL_RENAMED_0x7f13002c">Daalacdaha xidh</string>
+    <string name="APKTOOL_RENAMED_0x7f13002f">%1$s waxa uu doonayaa in uu isticmaalo kaamirada aaladdaada.</string>
+    <string name="APKTOOL_RENAMED_0x7f130030">%1$s ayaa rabo inuu isticmaalo goobta aaladaada.</string>
+    <string name="APKTOOL_RENAMED_0x7f130032">Fadlan u oggolow dhammaan warbaahinada in ay isticmaalaan doortaha faylka</string>
+    <string name="APKTOOL_RENAMED_0x7f130033">Oggolow</string>
+    <string name="APKTOOL_RENAMED_0x7f130034">Xannib</string>
+    <string name="APKTOOL_RENAMED_0x7f130039">Sii gal mareegta</string>
+    <string name="APKTOOL_RENAMED_0x7f13003a">Dib u noqo</string>
+    <string name="APKTOOL_RENAMED_0x7f13003b">Waxaa ka jira dhib shahaadada amniga ee uu isticmaalay %1$s. Macluumaadkaaga khaaska ah, sida furayaasha sirta ama lambarada kaadhka bangiga, ayaa laga yaabaa in aanay ammaan ahayn marka lala wadaago mareegtadan.</string>
+    <string name="APKTOOL_RENAMED_0x7f13003c">Mareegtan ma isticmaaleyso khad sugan</string>
+    <string name="APKTOOL_RENAMED_0x7f13003d">Dib u noqo</string>
+    <string name="APKTOOL_RENAMED_0x7f1300c9">Wax Ayaa Khaldamay</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ca">Isdhaafi</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cb">Iimaylka</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cd">Mareegta aad eegeyso waxay isku dayaysaa in ay furto app dibadda ah. Ma jeclaan lahayd inaad sii wadato?</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ce">Dib u noqo</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cf">Sii wad</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d0">Waxaad ka baxeysaa app-kayaga</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d1">Tani waxa laga yaabaa inay sabab u tahay cilad farsamo oo aanu ka shaqaynayno sidii aanu u hagaajin lahayn. Isku day inaad dib u soo kiciso boggan.</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d2">Dib u cusboonaysii</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d3">Bogga hadda lama heli karo</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d4">Magaca Labaad</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d5">Bogga lama soo muujin karo</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d6">Ku fur ...</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d7">Ku fur %1$s</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d8">Ikhtiyaaro badan</string>
+    <string name="APKTOOL_RENAMED_0x7f1300fa">Magaca Koowaad</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ff">Waxaad hadda ku daawanaysaa shaashad dhammeystiran. Dhinaca bidix u dhaqaaji ama taabo badhanka dib u noqo si aad uga baxdo.</string>
+    <string name="APKTOOL_RENAMED_0x7f130128">Waxaan dhibaato ku qabnaa dajinta %2$s ee %1$s hadeer. Waad isku dayi kartaa markale, ama ku isticmaali kartaa %2$s af Ingiriis (US) hadda.</string>
+    <string name="APKTOOL_RENAMED_0x7f130129">Waxyar inta aan diyaarineyno %1$s…</string>
+    <string name="APKTOOL_RENAMED_0x7f13012a">Markale isku day</string>
+    <string name="APKTOOL_RENAMED_0x7f13012b">Ku sii wad Ingiriiska (US)</string>
+</resources>

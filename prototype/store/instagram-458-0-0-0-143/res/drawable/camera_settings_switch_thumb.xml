@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:constantSize="true" android:enterFadeDuration="250" android:exitFadeDuration="250"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list android:paddingLeft="@dimen/abc_control_corner_material" android:paddingRight="@dimen/abc_control_corner_material">
+            <item android:gravity="center" android:height="24.0dp" android:width="24.0dp" android:drawable="@drawable/camera_settings_switch_thumb_on" />
+        </layer-list>
+    </item>
+    <item>
+        <layer-list android:paddingLeft="@dimen/abc_control_corner_material" android:paddingRight="@dimen/abc_control_corner_material">
+            <item android:gravity="center" android:height="16.0dp" android:width="16.0dp" android:drawable="@drawable/camera_settings_switch_thumb_off" />
+        </layer-list>
+    </item>
+</selector>

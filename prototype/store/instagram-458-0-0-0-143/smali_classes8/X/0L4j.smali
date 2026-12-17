@@ -1,0 +1,7 @@
+.class public final LX/0L4j;
+.super LX/0DwV;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/instagram/model/reels/ReelItem;

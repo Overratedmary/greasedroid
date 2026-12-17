@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="one">Dakika %1$d iliyopita</item>
+        <item quantity="other">%1$dm ago</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Muda wake unaisha baada ya saa %1$d</item>
+        <item quantity="other">Expires in %1$d hours</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">Inakwisha muda baada ya dakika %1$d</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">A task needs review</item>
+        <item quantity="other">Kazi %1$d zinahitaji kukaguliwa</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="other">%1$d zimejumuishwa</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">Abiria %1$d</item>
+        <item quantity="other">%1$d passengers</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d task needs review</item>
+        <item quantity="other">Kazi %1$d zinahitaji kukaguliwa</item>
+    </plurals>
+    <plurals name="hatch_card_pdp_rating_summary">
+        <item quantity="other">%1$s · uhakiki %2$d</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">Kiunganishi %1$d</item>
+        <item quantity="other">Viunganishi %1$d</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="other">Akaunti %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">Chaguo za nauli: msafiri %1$d</item>
+        <item quantity="other">Chaguo za nauli: wasafiri %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">Mfuko %1$d wa kubeba</item>
+        <item quantity="other">Mifuko %1$d ya kubeba</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">Mfuko %1$d uliokaguliwa</item>
+        <item quantity="other">%1$d checked bags</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">Shirika %1$d la ndege</item>
+        <item quantity="other">Mashirika %1$d ya ndege</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">Komesha %1$d</item>
+        <item quantity="other">%1$d stops</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="other">Chagua picha %1$d</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="other">Kurudisha ndani ya siku %1$d bila malipo</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="one">Gari %1$d</item>
+        <item quantity="other">Magari %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">Begi %1$d kubwa</item>
+        <item quantity="other">Mabegi makubwa %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="other">km %1$s zimejumuishwa</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="one">Maili %1$s imejumuishwa</item>
+        <item quantity="other">Maili %1$s zimejumuishwa</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="one">Kiti %1$d</item>
+        <item quantity="other">Viti %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">Tazama gari %1$d</item>
+        <item quantity="other">Tazama magari yote %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">Begi %1$d ndogo</item>
+        <item quantity="other">Mifuko %1$d midogo</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="other">+%1$d zaidi</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_summary">
+        <item quantity="other">%1$s · bidhaa %2$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">Bidhaa %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_optional_up_to">
+        <item quantity="other">Hiari · hadi %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_at_least">
+        <item quantity="other">Inahitajika · chagua angalau %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_exactly">
+        <item quantity="other">Inahitajika · chagua %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_range">
+        <item quantity="other">Inahitajika · chagua %1$d hadi %2$d</item>
+    </plurals>
+    <plurals name="hatch_video_grid_more_videos">
+        <item quantity="one">%1$d more video</item>
+        <item quantity="other">Video %1$d zaidi</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">Kila saa %1$d</item>
+        <item quantity="other">Every %1$d hours</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Kila baada ya dakika %1$d</item>
+        <item quantity="other">Every %1$d minutes</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Kila sekunde %1$d</item>
+        <item quantity="other">Every %1$d seconds</item>
+    </plurals>
+</resources>

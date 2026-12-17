@@ -1,0 +1,11 @@
+.class public interface abstract LX/0lpe;
+.super Ljava/lang/Object;
+.source ""
+
+
+# virtual methods
+.method public abstract FWR(Ljava/lang/String;)V
+.end method
+
+.method public abstract onSuccess()V
+.end method

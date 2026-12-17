@@ -1,0 +1,23 @@
+.class public abstract LX/04Ne;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/02ao;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, LX/034A;->A00:LX/034z;
+
+    invoke-static {v0}, LX/02aj;->A00(LX/0lsd;)LX/02ao;
+
+    move-result-object v0
+
+    sput-object v0, LX/04Ne;->A00:LX/02ao;
+
+    return-void
+.end method

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="find_friends_fragment_empty_view" format="string">L|15000|554|83F1</item>
+</resources>

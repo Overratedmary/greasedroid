@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_RENAMED_0x7f130003">Ciutat</string>
+    <string name="APKTOOL_RENAMED_0x7f130004">Adreça</string>
+    <string name="APKTOOL_RENAMED_0x7f130008">Vols emplenar-ho automàticament amb la targeta del teu compte publicitari?</string>
+    <string name="APKTOOL_RENAMED_0x7f13002c">Tancar el navegador</string>
+    <string name="APKTOOL_RENAMED_0x7f130033">Permet</string>
+    <string name="APKTOOL_RENAMED_0x7f130034">Bloqueja</string>
+    <string name="APKTOOL_RENAMED_0x7f13003a">Torna enrere</string>
+    <string name="APKTOOL_RENAMED_0x7f1300c9">"S'ha produït un error"</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cb">Correu electrònic</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d2">Actualitza</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d4">Cognom</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d8">Més opcions</string>
+    <string name="APKTOOL_RENAMED_0x7f1300fa">Nom</string>
+    <string name="APKTOOL_RENAMED_0x7f130128">Tenim problemes per a configurar %2$s en %1$s. Ho pots tornar a provar o utilitzar %2$s en anglès (Estats Units) de moment.</string>
+    <string name="APKTOOL_RENAMED_0x7f130129">"Espera un moment mentres s'instal·la el %1$s"</string>
+    <string name="APKTOOL_RENAMED_0x7f13012a">Torna-ho a provar</string>
+    <string name="APKTOOL_RENAMED_0x7f130145">Tanca</string>
+    <string name="APKTOOL_RENAMED_0x7f130148">Toca per afegir la targeta</string>
+    <string name="APKTOOL_RENAMED_0x7f130174">Codi postal</string>
+    <string name="APKTOOL_RENAMED_0x7f130220">Les teves ulleres estan connectades</string>
+    <string name="APKTOOL_RENAMED_0x7f130261">Telèfon</string>
+    <string name="APKTOOL_RENAMED_0x7f130265">"Defineix l'hora"</string>
+</resources>

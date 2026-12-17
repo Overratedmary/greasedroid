@@ -1,0 +1,39 @@
+.class public final LX/0c2f;
+.super LX/0f0B;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:LX/0f0B;
+
+.field public final synthetic A01:LX/0CVp;
+
+.field public final synthetic A02:Z
+
+
+# direct methods
+.method public constructor <init>(LX/0f0B;LX/0CVp;Z)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
+
+    iput-boolean p3, p0, LX/0c2f;->A02:Z
+
+    iput-object p1, p0, LX/0c2f;->A00:LX/0f0B;
+
+    iput-object p2, p0, LX/0c2f;->A01:LX/0CVp;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

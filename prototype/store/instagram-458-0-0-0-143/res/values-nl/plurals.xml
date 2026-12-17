@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="__external__gallery_delete_confirm_dialog_message_items">
+        <item quantity="one">%1$d item verwijderen?</item>
+        <item quantity="other">%1$d items verwijderen?</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_failed_items">
+        <item quantity="one">Kan %1$d item niet verwijderen.</item>
+        <item quantity="other">%1$d items kunnen niet worden verwijderd.</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_limit">
+        <item quantity="one">Je kunt %1$d foto of video tegelijk verwijderen.</item>
+        <item quantity="other">"Je kunt maximaal %1$d foto's en video's tegelijk verwijderen."</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit">
+        <item quantity="one">Je kunt maximaal %1$d foto of video tegelijk delen.</item>
+        <item quantity="other">"Je kunt maximaal %1$d foto's en video's tegelijk delen."</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_post">
+        <item quantity="one">Je kunt maximaal %1$d foto of video in één bericht delen.</item>
+        <item quantity="other">"Je kunt maximaal %1$d foto's en video's delen in één bericht."</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_stories">
+        <item quantity="one">Je kunt maximaal %1$d foto of video delen in je verhaal.</item>
+        <item quantity="other">"Je kunt maximaal %1$d foto's en video's delen in je verhaal."</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d d geleden</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d u geleden</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d m geleden</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d browsertaak</item>
+        <item quantity="other">%1$d browsertaken</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">Vervalt over %1$d uur</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Vervalt over %1$d minuut</item>
+        <item quantity="other">Vervalt over %1$d minuten</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">Een taak moet worden beoordeeld</item>
+        <item quantity="other">%1$d taken moeten worden beoordeeld</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="other">%1$d inbegrepen</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d passagier</item>
+        <item quantity="other">%1$d passagiers</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d taak moet worden beoordeeld</item>
+        <item quantity="other">%1$d taken moeten worden beoordeeld</item>
+    </plurals>
+    <plurals name="hatch_card_pdp_rating_summary">
+        <item quantity="one">%1$s · %2$d beoordeling</item>
+        <item quantity="other">%1$s · %2$d beoordelingen</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_bags_included">
+        <item quantity="other">%1$d inbegrepen</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">Fare options: %1$d traveler</item>
+        <item quantity="other">Tariefopties: %1$d reizigers</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d handbagageartikel</item>
+        <item quantity="other">%1$d handbagageartikelen</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d ingecheckte tas</item>
+        <item quantity="other">%1$d ingecheckte tassen</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">%1$d luchtvaartmaatschappij</item>
+        <item quantity="other">%1$d luchtvaartmaatschappijen</item>
+    </plurals>
+    <plurals name="hatch_flight_results_travelers">
+        <item quantity="one">%1$d reiziger</item>
+        <item quantity="other">%1$d reizigers</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="one">%1$d afbeelding kiezen</item>
+        <item quantity="other">%1$d afbeeldingen kiezen</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Optie %1$s</item>
+        <item quantity="other">Opties %1$s</item>
+    </plurals>
+    <plurals name="hatch_media_grid_more_images">
+        <item quantity="one">Nog %1$d afbeelding</item>
+        <item quantity="other">Nog %1$d afbeeldingen</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">%1$d dag gratis retourneren</item>
+        <item quantity="other">%1$d dagen gratis retourneren</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="other">Gratis retourneren binnen %1$d dagen</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="one">Retourneren binnen %1$d dag</item>
+        <item quantity="other">Retourneren binnen %1$d dagen</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">Tijdelijke kaart vervalt over %1$d uur</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="one">%1$d auto</item>
+        <item quantity="other">"%1$d auto's"</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">%1$d grote koffer</item>
+        <item quantity="other">%1$d grote koffers</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="other">%1$s km inbegrepen</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="other">%1$s mijl inbegrepen</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="one">%1$d zitplaats</item>
+        <item quantity="other">%1$d zitplaatsen</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">%1$d auto bekijken</item>
+        <item quantity="other">"Alle %1$d auto's weergeven"</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">%1$d kleine tas</item>
+        <item quantity="other">%1$d kleine tassen</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="other">+%1$d meer</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_optional_up_to">
+        <item quantity="other">Optioneel · tot %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_at_least">
+        <item quantity="other">Vereist · kies minimaal %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_exactly">
+        <item quantity="other">Vereist · kies %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_range">
+        <item quantity="other">Vereist · kies %1$d tot %2$d</item>
+    </plurals>
+    <plurals name="hatch_video_grid_more_videos">
+        <item quantity="one">Nog %1$d video</item>
+        <item quantity="other">"Nog %1$d video's"</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Alle (%1$d) volgen</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Volgen (%1$d)</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">Elk %1$d uur</item>
+        <item quantity="other">Elke %1$d uur</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Elke %1$d minuut</item>
+        <item quantity="other">Elke %1$d minuten</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Elke %1$d seconde</item>
+        <item quantity="other">Elke %1$d seconden</item>
+    </plurals>
+</resources>

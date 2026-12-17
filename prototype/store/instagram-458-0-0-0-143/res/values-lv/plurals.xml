@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">pirms %1$d min.</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Derīgums beigsies pēc %1$d minūtes</item>
+        <item quantity="other">Derīgums beigsies pēc %1$d minūtēm</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="zero">Jāpārskata %1$d uzdevumu</item>
+        <item quantity="one">Jāpārskata %1$d uzdevums</item>
+        <item quantity="other">Jāpārskata %1$d uzdevumi</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="zero">Jāpārskata %1$d uzdevumu</item>
+        <item quantity="one">Jāpārskata %1$d uzdevums</item>
+        <item quantity="other">Jāpārskata %1$d uzdevumi</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="zero">%1$d savienotāju</item>
+        <item quantity="one">%1$d savienotājs</item>
+        <item quantity="other">%1$d savienotāji</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="zero">%1$d kontu</item>
+        <item quantity="one">%1$d konts</item>
+        <item quantity="other">%1$d konti</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="zero">Tarifu opcijas: %1$d ceļotāju</item>
+        <item quantity="one">Tarifu opcijas: %1$d ceļotājs</item>
+        <item quantity="other">Tarifu opcijas: %1$d ceļotāji</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="zero">%1$d rokas bagāžas vienību</item>
+        <item quantity="one">%1$d rokas bagāžas vienība</item>
+        <item quantity="other">%1$d rokas bagāžas vienības</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="zero">%1$d aviosabiedrību</item>
+        <item quantity="one">%1$d aviosabiedrība</item>
+        <item quantity="other">%1$d aviosabiedrības</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="zero">%1$d automašīnu</item>
+        <item quantity="one">%1$d automašīna</item>
+        <item quantity="other">%1$d automašīnas</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="zero">%1$d lielu somu</item>
+        <item quantity="one">%1$d liela soma</item>
+        <item quantity="other">%1$d lielas somas</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="one">Ietverts %1$s km</item>
+        <item quantity="other">Ietverti %1$s km</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="one">Ietverta %1$s jūdze</item>
+        <item quantity="other">Ietvertas %1$s jūdzes</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="zero">%1$d vietu</item>
+        <item quantity="one">%1$d vieta</item>
+        <item quantity="other">%1$d vietas</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">Skatīt visu %1$d automašīnu</item>
+        <item quantity="other">Skatīt visas %1$d automašīnas</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="zero">%1$d mazu somu</item>
+        <item quantity="one">%1$d maza soma</item>
+        <item quantity="other">%1$d mazas somas</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="zero">%1$d preču</item>
+        <item quantity="one">%1$d prece</item>
+        <item quantity="other">%1$d preces</item>
+    </plurals>
+</resources>

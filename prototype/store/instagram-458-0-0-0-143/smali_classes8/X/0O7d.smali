@@ -1,0 +1,76 @@
+.class public final LX/0O7d;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0aDl;
+
+
+# instance fields
+.field public final $t:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, LX/0O7d;->$t:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFailure(Ljava/lang/Throwable;)V
+    .locals 4
+
+    iget v1, p0, LX/0O7d;->$t:I
+
+    const/4 v0, 0x4
+
+    if-eq v1, v0, :cond_1
+
+    const/4 v0, 0x5
+
+    if-ne v1, v0, :cond_0
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    const-string v1, "HeliumCookieBackupOnBackground"
+
+    const-string v0, "Cookie backup failed"
+
+    invoke-static {v1, v0, p1}, LX/01oo;->A0E(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    sget-object v3, LX/02gx;->A01:LX/02gx;
+
+    sget-object v2, LX/0008;->A01:Ljava/lang/Integer;
+
+    const v1, 0x2d71ad6
+
+    const-string v0, "cookie_backup_failure"
+
+    invoke-static {v3, v2, v0, p1, v1}, LX/02gx;->A07(LX/02gx;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Throwable;I)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    const-string v1, "EmergencyPushPeriodicFetchWorker"
+
+    const-string v0, "Background worker schedule failed"
+
+    invoke-static {v1, v0, p1}, LX/01oo;->A0E(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic onSuccess(Ljava/lang/Object;)V
+    .locals 0
+
+    return-void
+.end method

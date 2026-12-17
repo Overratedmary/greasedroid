@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="other">Mayar da kaya a kyauta a cikin kwanaki %1$d</item>
+    </plurals>
+</resources>

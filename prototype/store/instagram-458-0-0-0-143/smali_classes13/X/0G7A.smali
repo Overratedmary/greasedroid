@@ -1,0 +1,130 @@
+.class public abstract LX/0G7A;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Ljava/lang/Integer;)Ljava/lang/String;
+    .locals 0
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    packed-switch p0, :pswitch_data_0
+
+    :pswitch_0
+    const-string p0, "fan_club_guided_activation"
+
+    return-object p0
+
+    :pswitch_1
+    const-string p0, "profile"
+
+    return-object p0
+
+    :pswitch_2
+    const-string p0, "comments_thread"
+
+    return-object p0
+
+    :pswitch_3
+    const-string p0, "fan_onboarding_consideration"
+
+    return-object p0
+
+    :pswitch_4
+    const-string p0, "fan_management_consideration"
+
+    return-object p0
+
+    :pswitch_5
+    const-string p0, "creator_management_consideration"
+
+    return-object p0
+
+    :pswitch_6
+    const-string p0, "fan_club_custom_benefits_selection"
+
+    return-object p0
+
+    :pswitch_7
+    const-string p0, "story_viewer"
+
+    return-object p0
+
+    :pswitch_8
+    const-string p0, "stories_teaser_badge"
+
+    return-object p0
+
+    :pswitch_9
+    const-string p0, "camera"
+
+    return-object p0
+
+    :pswitch_a
+    const-string p0, "creator_management_settings"
+
+    return-object p0
+
+    :pswitch_b
+    const/16 p0, 0x1d59
+
+    invoke-static {p0}, LX/0000;->A00(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_c
+    const-string p0, "removed_subscriber_list"
+
+    return-object p0
+
+    :pswitch_d
+    const-string p0, "feed"
+
+    return-object p0
+
+    :pswitch_e
+    const/16 p0, 0x6d
+
+    invoke-static {p0}, LX/0063;->A00(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_f
+    const-string p0, "creator_settings_fan_club_guided_activation"
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_2
+        :pswitch_3
+        :pswitch_4
+        :pswitch_5
+        :pswitch_6
+        :pswitch_0
+        :pswitch_0
+        :pswitch_7
+        :pswitch_8
+        :pswitch_0
+        :pswitch_9
+        :pswitch_a
+        :pswitch_b
+        :pswitch_c
+        :pswitch_d
+        :pswitch_0
+        :pswitch_e
+        :pswitch_0
+        :pswitch_0
+        :pswitch_f
+    .end packed-switch
+.end method

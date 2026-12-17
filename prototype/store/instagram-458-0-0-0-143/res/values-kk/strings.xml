@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_RENAMED_0x7f130004">Мекенжай</string>
+    <string name="APKTOOL_RENAMED_0x7f130008">Жарнама аккаунтында картамен автоматты толтырылсын ба?</string>
+    <string name="APKTOOL_RENAMED_0x7f13002c">Браузерді жабу</string>
+    <string name="APKTOOL_RENAMED_0x7f13002f">%1$s құрылғыңыздың камерасын пайдаланғысы келеді.</string>
+    <string name="APKTOOL_RENAMED_0x7f130030">%1$s құрылғыңыздың геодеректерін пайдаланғысы келеді.</string>
+    <string name="APKTOOL_RENAMED_0x7f130033">Рұқсат беру</string>
+    <string name="APKTOOL_RENAMED_0x7f130034">Блоктау</string>
+    <string name="APKTOOL_RENAMED_0x7f130038">Бұл сайтқа арналған қауіпсіздік сертификатына қатысты мәселе туындады</string>
+    <string name="APKTOOL_RENAMED_0x7f130039">Веб-сайтқа өту</string>
+    <string name="APKTOOL_RENAMED_0x7f13003a">Артқа</string>
+    <string name="APKTOOL_RENAMED_0x7f13003b">%1$s пайдаланатын қауіпсіздік сертификатына қатысты мәселе туындады. Құпия сөздеріңіз немесе несиелік карта нөмірлері сияқты жеке ақпаратыңызды осы сайтта бөліссеңіз, оған қауіп төнуі мүмкін.</string>
+    <string name="APKTOOL_RENAMED_0x7f13003c">Бұл сайт қауіпсіз байланысты пайдаланбайды</string>
+    <string name="APKTOOL_RENAMED_0x7f13003e">Қауіпсіздік қатесі</string>
+    <string name="APKTOOL_RENAMED_0x7f1300c9">Бірдеңе дұрыс болмады</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cb">Электрондық пошта</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cd">Сіз қарап отырған веб-сайт сыртқы қолданбаны ашпақ. Жалғастырғыңыз келе ме?</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ce">Артқа</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cf">Жалғастыру</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d0">Қолданбамыздан шығудасыз</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d1">Бұл техникалық қатеге байланысты болуы мүмкін. Оны түзетіп жатырмыз. Осы бетті қайта жүктеп көріңіз.</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d2">Жаңарту</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d3">Дәл қазір бет қолжетімді емес</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d4">Тегіңіз</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d5">Бетті жүктеу мүмкін емес</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d6">… арқылы ашу</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d7">%1$s қолданбасында ашу</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d8">Қосымша опциялар</string>
+    <string name="APKTOOL_RENAMED_0x7f1300fa">Есіміңіз</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ff">Толық экран режимі қосылды. Одан шығу үшін солға сырғыту немесе \"Артқа\" түймесін басу керек.</string>
+    <string name="APKTOOL_RENAMED_0x7f130128">Дәл қазір %2$s үшін %1$s тілін орнату мүмкін емес. Қайталап көруіңізге немесе %2$s қолданбасын әзірше ағылшын (АҚШ) тілінде пайдалануыңызға болады.</string>
+    <string name="APKTOOL_RENAMED_0x7f130129">Кішкене күте тұрыңыз. %1$s орнатылуда…</string>
+    <string name="APKTOOL_RENAMED_0x7f13012a">Қайталап көру</string>
+    <string name="APKTOOL_RENAMED_0x7f13012b">Ағылшын тілінде (АҚШ) жалғастыру</string>
+    <string name="APKTOOL_RENAMED_0x7f130145">Жабу</string>
+    <string name="APKTOOL_RENAMED_0x7f130148">Карта қосу үшін түртіңіз</string>
+    <string name="APKTOOL_RENAMED_0x7f130220">Көзілдіріктер қосулы</string>
+    <string name="APKTOOL_RENAMED_0x7f130261">Телефон</string>
+    <string name="APKTOOL_RENAMED_0x7f130265">Уақытты орнату</string>
+</resources>

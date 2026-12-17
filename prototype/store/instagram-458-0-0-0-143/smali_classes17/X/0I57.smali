@@ -1,0 +1,37 @@
+.class public final LX/0I57;
+.super LX/01rr;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:LX/05iG;
+
+
+# direct methods
+.method public constructor <init>(LX/05iG;)V
+    .locals 3
+
+    const/16 v2, 0x20f
+
+    const/4 v1, 0x3
+
+    const/4 v0, 0x0
+
+    iput-object p1, p0, LX/0I57;->A00:LX/05iG;
+
+    invoke-direct {p0, v2, v1, v0}, LX/01rr;-><init>(IIZ)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, LX/0I57;->A00:LX/05iG;
+
+    invoke-virtual {v0}, LX/05iG;->A0T()V
+
+    return-void
+.end method

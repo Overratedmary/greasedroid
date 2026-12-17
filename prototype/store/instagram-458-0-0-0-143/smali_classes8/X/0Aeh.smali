@@ -1,0 +1,119 @@
+.class public final LX/0Aeh;
+.super LX/0cE0;
+.source ""
+
+# interfaces
+.implements LX/0QBE;
+
+
+# direct methods
+.method public constructor <init>(Lcom/facebook/jni/HybridData;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, LX/0cE0;-><init>(Lcom/facebook/jni/HybridData;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final B5M()Ljava/util/List;
+    .locals 2
+
+    const-class v1, LX/0rZK;
+
+    const v0, -0x65cde775
+
+    invoke-virtual {p0, v0, v1}, LX/07Sm;->A1b(ILjava/lang/Class;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic Bvj(I)Ljava/lang/Object;
+    .locals 2
+
+    const v0, -0x65cde775
+
+    if-ne p1, v0, :cond_0
+
+    invoke-interface {p0}, LX/0QBE;->B5M()Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const-string v0, "Requested missing field (hash: "
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ")"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final synthetic Hqr()Ljava/util/Map;
+    .locals 3
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    const-string v1, "asset_recommendations"
+
+    invoke-virtual {p0}, LX/0Aeh;->B5M()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/02hw;->A0A(Ljava/lang/Object;Ljava/util/List;Ljava/util/Map;)V
+
+    invoke-static {v2}, LX/01yv;->A0B(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final HrE()Lcom/facebook/pando/TreeUpdaterJNI;
+    .locals 2
+
+    sget-object v0, Lcom/facebook/pando/TreeUpdaterJNI;->$redex_init_class:Lcom/facebook/pando/TreeUpdaterJNI;
+
+    invoke-virtual {p0}, LX/0Aeh;->Hqr()Ljava/util/Map;
+
+    move-result-object v1
+
+    new-instance v0, Lcom/facebook/pando/TreeUpdaterJNI;
+
+    invoke-direct {v0, v1, p0}, Lcom/facebook/pando/TreeUpdaterJNI;-><init>(Ljava/util/Map;Lcom/facebook/pando/TreeJNI;)V
+
+    return-object v0
+.end method
+
+.method public final getTypeName()Ljava/lang/String;
+    .locals 1
+
+    const/16 v0, 0x285
+
+    invoke-static {v0}, LX/0027;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

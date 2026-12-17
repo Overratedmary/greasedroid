@@ -1,0 +1,11 @@
+.class public final LX/0ckg;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/instagram/comments/mvvm/data/MediaCommentListRepository;
+
+.field public A01:LX/0d1y;
+
+.field public A02:Ljava/util/Map;

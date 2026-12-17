@@ -1,0 +1,54 @@
+.class public final LX/0xmY;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/05C6;
+
+
+# instance fields
+.field public final synthetic A00:LX/0Cqj;
+
+.field public final synthetic A01:LX/0WRP;
+
+
+# direct methods
+.method public constructor <init>(LX/0Cqj;LX/0WRP;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0xmY;->A00:LX/0Cqj;
+
+    iput-object p2, p0, LX/0xmY;->A01:LX/0WRP;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Abm()LX/0agn;
+    .locals 3
+
+    iget-object v0, p0, LX/0xmY;->A00:LX/0Cqj;
+
+    iget-object v1, v0, LX/0Cqj;->A00:Landroid/content/Context;
+
+    iget-object v0, v0, LX/0Cqj;->A01:LX/05C6;
+
+    invoke-interface {v0}, LX/05C6;->Abm()LX/0agn;
+
+    move-result-object v0
+
+    new-instance v2, LX/0dVC;
+
+    invoke-direct {v2, v1, v0}, LX/0dVC;-><init>(Landroid/content/Context;LX/0agn;)V
+
+    iget-object v1, p0, LX/0xmY;->A01:LX/0WRP;
+
+    new-instance v0, LX/0xms;
+
+    invoke-direct {v0, v2, v1}, LX/0xms;-><init>(LX/0dVC;LX/0WRP;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,45 @@
+.class public final LX/0BVt;
+.super LX/0Ar8;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:Landroid/os/Bundle;
+
+.field public final synthetic A01:LX/0Ar7;
+
+.field public final synthetic A02:Ljava/lang/String;
+
+.field public final synthetic A03:Ljava/util/Map;
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Bundle;LX/0Ar7;Ljava/lang/String;Ljava/util/Map;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null,
+            null
+        }
+    .end annotation
+
+    iput-object p3, p0, LX/0BVt;->A02:Ljava/lang/String;
+
+    iput-object p4, p0, LX/0BVt;->A03:Ljava/util/Map;
+
+    iput-object p1, p0, LX/0BVt;->A00:Landroid/os/Bundle;
+
+    iput-object p2, p0, LX/0BVt;->A01:LX/0Ar7;
+
+    invoke-direct {p0, p2}, LX/0Ar8;-><init>(LX/0Ar7;)V
+
+    return-void
+.end method

@@ -1,0 +1,248 @@
+.class public final LX/1Flm;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# instance fields
+.field public A00:Ljava/lang/Integer;
+
+.field public A01:Ljava/lang/String;
+
+.field public A02:Ljava/math/BigDecimal;
+
+
+# virtual methods
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .locals 3
+
+    check-cast p1, LX/1Flm;
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    iget-object v1, p0, LX/1Flm;->A01:Ljava/lang/String;
+
+    if-eqz v1, :cond_3
+
+    iget-object v0, p1, LX/1Flm;->A01:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const-string v2, "Check failed."
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, LX/1Flm;->A00:Ljava/lang/Integer;
+
+    iget-object v0, p1, LX/1Flm;->A00:Ljava/lang/Integer;
+
+    invoke-static {v1, v0}, LX/019I;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v1, p0, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    iget-object v0, p1, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
+
+    move-result v0
+
+    return v0
+
+    :cond_1
+    invoke-static {v2}, LX/000H;->A0U(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_2
+    invoke-static {v2}, LX/000H;->A0U(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_3
+    invoke-static {}, LX/000H;->A0T()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-eq p0, p1, :cond_0
+
+    const/4 v2, 0x0
+
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    check-cast p1, LX/1Flm;
+
+    iget-object v1, p0, LX/1Flm;->A01:Ljava/lang/String;
+
+    if-eqz v1, :cond_1
+
+    iget-object v0, p1, LX/1Flm;->A01:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    iget-object v0, p1, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    invoke-static {v1, v0}, LX/019I;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, LX/1Flm;->A00:Ljava/lang/Integer;
+
+    iget-object v0, p1, LX/1Flm;->A00:Ljava/lang/Integer;
+
+    invoke-static {v1, v0}, LX/019I;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    :cond_0
+    return v3
+
+    :cond_1
+    invoke-static {}, LX/000H;->A0T()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object v1, p0, LX/1Flm;->A01:Ljava/lang/String;
+
+    iget-object v0, p0, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    filled-new-array {v1, v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 6
+
+    iget-object v3, p0, LX/1Flm;->A02:Ljava/math/BigDecimal;
+
+    iget-object v0, p0, LX/1Flm;->A00:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v2
+
+    iget-object v0, p0, LX/1Flm;->A01:Ljava/lang/String;
+
+    invoke-static {v3}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {v0}, Ljava/util/Currency;->getInstance(Ljava/lang/String;)Ljava/util/Currency;
+
+    move-result-object v1
+
+    invoke-static {v1}, LX/019I;->A0J(Ljava/lang/Object;)V
+
+    invoke-static {}, LX/04nd;->A01()Ljava/util/Locale;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/text/NumberFormat;->getCurrencyInstance(Ljava/util/Locale;)Ljava/text/NumberFormat;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v1}, Ljava/text/NumberFormat;->setCurrency(Ljava/util/Currency;)V
+
+    invoke-virtual {v3}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    long-to-double v3, v0
+
+    int-to-double v0, v2
+
+    div-double/2addr v3, v0
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->log10(D)D
+
+    move-result-wide v1
+
+    double-to-int v0, v1
+
+    invoke-virtual {v5, v0}, Ljava/text/NumberFormat;->setMinimumFractionDigits(I)V
+
+    invoke-virtual {v5, v0}, Ljava/text/NumberFormat;->setMaximumFractionDigits(I)V
+
+    sget-object v0, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
+
+    invoke-virtual {v5, v0}, Ljava/text/NumberFormat;->setRoundingMode(Ljava/math/RoundingMode;)V
+
+    invoke-virtual {v5, v3, v4}, Ljava/text/NumberFormat;->format(D)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/019I;->A0J(Ljava/lang/Object;)V
+
+    return-object v0
+
+    :cond_0
+    invoke-static {}, LX/000H;->A0T()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

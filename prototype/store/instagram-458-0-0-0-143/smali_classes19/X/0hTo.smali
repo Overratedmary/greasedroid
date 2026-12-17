@@ -1,0 +1,101 @@
+.class public final LX/0hTo;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0aIk;
+
+
+# instance fields
+.field public final A00:Lcom/instagram/common/gallery/model/GalleryItem;
+
+.field public final A01:LX/0Bjh;
+
+.field public final A02:LX/0Bjg;
+
+.field public final A03:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/instagram/common/gallery/model/GalleryItem;LX/0Bjh;LX/0Bjg;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0hTo;->A00:Lcom/instagram/common/gallery/model/GalleryItem;
+
+    iput-object p3, p0, LX/0hTo;->A02:LX/0Bjg;
+
+    iput-object p2, p0, LX/0hTo;->A01:LX/0Bjh;
+
+    iget-object v0, p1, Lcom/instagram/common/gallery/model/GalleryItem;->A0A:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0hTo;->A03:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic EKy(Ljava/lang/Object;)Z
+    .locals 3
+
+    check-cast p1, LX/0hTo;
+
+    const/4 v2, 0x0
+
+    invoke-static {p1, v2}, LX/019I;->A0b(Ljava/lang/Object;I)V
+
+    iget-object v1, p0, LX/0hTo;->A03:Ljava/lang/String;
+
+    iget-object v0, p1, LX/0hTo;->A03:Ljava/lang/String;
+
+    invoke-static {v1, v0}, LX/019I;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/0hTo;->A00:Lcom/instagram/common/gallery/model/GalleryItem;
+
+    iget-object v0, p1, LX/0hTo;->A00:Lcom/instagram/common/gallery/model/GalleryItem;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/0hTo;->A02:LX/0Bjg;
+
+    iget-object v0, p1, LX/0hTo;->A02:LX/0Bjg;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/0hTo;->A01:LX/0Bjh;
+
+    iget-object v0, p1, LX/0hTo;->A01:LX/0Bjh;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v2, 0x1
+
+    :cond_0
+    return v2
+.end method
+
+.method public final bridge synthetic getKey()Ljava/lang/Object;
+    .locals 1
+
+    iget-object v0, p0, LX/0hTo;->A03:Ljava/lang/String;
+
+    return-object v0
+.end method

@@ -1,0 +1,46 @@
+.class public final LX/0Gwi;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Pt2;
+
+
+# static fields
+.field public static final A00:LX/0Gwi;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0Gwi;
+
+    invoke-direct {v0}, LX/0Gwi;-><init>()V
+
+    sput-object v0, LX/0Gwi;->A00:LX/0Gwi;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final EZ9(Lcom/instagram/creation/capture/quickcapture/rulesystem/model/CaptureRuleSystemState;)Z
+    .locals 1
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    iget-boolean v0, p1, Lcom/instagram/creation/capture/quickcapture/rulesystem/model/CaptureRuleSystemState;->A0W:Z
+
+    xor-int/lit8 v0, v0, 0x1
+
+    return v0
+.end method

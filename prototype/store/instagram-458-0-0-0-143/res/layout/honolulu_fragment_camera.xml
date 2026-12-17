@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.instagram.honolulu.views.customviews.ConfigurationReportingFrameLayout android:id="@id/camera_root" android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/camera_container_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <view android:id="@id/camera_view" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true" class="android.view.SurfaceView" />
+        <com.instagram.honolulu.qrcode.QrCodeOutlineView android:id="@id/qr_code_outline_view" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+        <com.instagram.honolulu.views.customviews.FocusView android:id="@id/focus_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <view android:layout_gravity="left|top" android:id="@id/concurrent_camera_bounds" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" class="android.view.View" />
+        <com.instagram.honolulu.qrcode.QrCodeLinkButtonView android:id="@id/qr_code_link_button" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" android:layout_marginStart="@dimen/abc_floating_window_z" android:layout_marginEnd="@dimen/abc_floating_window_z" />
+        <com.instagram.honolulu.views.customviews.CountdownTimerView android:layout_gravity="center" android:id="@id/countdown_timer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/hold_still_middle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+            <TextView android:textSize="24.0sp" android:textColor="@color/bds_white" android:gravity="center" android:id="@id/hold_still_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/account_group_management_clickable_width" android:text="@string/APKTOOL_RENAMED_0x7f13004e" android:lineSpacingMultiplier="1.28" android:alpha="0.0" android:fontFamily="sans-serif" android:accessibilityLiveRegion="polite" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/hold_still_middle" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.instagram.honolulu.holdstill.HoldStillGuideView android:layout_gravity="center" android:id="@id/hold_still_guide" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/cover_frame" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/cover_frame_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </FrameLayout>
+    <view android:id="@id/screen_flash_view" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" class="android.view.View" />
+    <include android:id="@id/controls_container" layout="@layout/honolulu_camera_ui_overlay" />
+    <view android:id="@id/countdown_flash" android:background="@color/bds_white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" class="android.view.View" />
+    <FrameLayout android:id="@id/camera_permissions_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.instagram.honolulu.views.customviews.ConfigurationReportingFrameLayout>

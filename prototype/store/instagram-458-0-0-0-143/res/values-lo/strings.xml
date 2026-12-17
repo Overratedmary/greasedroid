@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_RENAMED_0x7f130003">ເມືອງ</string>
+    <string name="APKTOOL_RENAMED_0x7f130008">ຕື່ມໃສ່ອັດຕະໂນມັດດ້ວຍບັດຈາກບັນຊີໂຄສະນາຂອງທ່ານບໍ?</string>
+    <string name="APKTOOL_RENAMED_0x7f13002c">ປິດໂປຣແກຣມທ່ອງເວັບ</string>
+    <string name="APKTOOL_RENAMED_0x7f13002f">%1$s ຕ້ອງການໃຊ້ກ້ອງຖ່າຍຮູບຂອງອຸປະກອນ.</string>
+    <string name="APKTOOL_RENAMED_0x7f130030">%1$s ຕ້ອງການໃຊ້ສະຖານທີ່ຂອງອຸປະກອນຂອງທ່ານ.</string>
+    <string name="APKTOOL_RENAMED_0x7f130033">ອະນຸຍາດ</string>
+    <string name="APKTOOL_RENAMED_0x7f130034">ບລັອກ</string>
+    <string name="APKTOOL_RENAMED_0x7f130039">ສືບຕໍ່ໄປຍັງເວັບໄຊ</string>
+    <string name="APKTOOL_RENAMED_0x7f13003a">ກັບຄືນ</string>
+    <string name="APKTOOL_RENAMED_0x7f13003b">ເກີດບັນຫາກັບໃບຮັບຮອງຄວາມປອດໄພທີ່ໃຊ້ໂດຍ %1$s. ຂໍ້​ມູນ​ສ່ວນ​ຕົວ​ຂອງ​ທ່ານ​ ເຊັ່ນ​: ລະ​ຫັດ​ຜ່ານ​ ຫຼື ​ເລກ​ບັດ​ເຄຣ​ດິດ​, ອາດ​ຈະ​ບໍ່​ປອດ​ໄພເມື່ອ​ແບ່ງ​ປັນ​ກັບ​ເວັບ​ໄຊ​​ນີ້​.</string>
+    <string name="APKTOOL_RENAMED_0x7f13003c">ເວັບໄຊນີ້ບໍ່ໄດ້ໃຊ້ການເຊື່ອມຕໍ່ທີ່ປອດໄພ.</string>
+    <string name="APKTOOL_RENAMED_0x7f1300c9">ເກີດບາງຢ່າງຜິດພາດຂຶ້ນ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ca">ປິດໄວ້</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cb">ອີເມວ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cd">ເວັບໄຊທ໌ທີ່ທ່ານກໍາລັງເບິ່ງແມ່ນພະຍາຍາມເປີດແອັບພາຍນອກ. ທ່ານຕ້ອງການດໍາເນີນຕໍ່ບໍ?</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ce">ກັບຄືນ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300cf">ດຳເນີນການຕໍ່</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d0">ທ່ານກຳລັງອອກຈາກແອັບຂອງພວກເຮົາ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d1">ສິ່ງນີ້ອາດຈະເປັນຍ້ອນຄວາມຜິດພາດທາງເຕັກນິກທີ່ພວກເຮົາກໍາລັງເຮັດວຽກເພື່ອແກ້ໄຂ. ລອງໂຫຼດເພຈນີ້ຄືນໃໝ່.</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d2">ໂຫຼດໃໝ່</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d3">ເພຈບໍ່ສາມາດໃຊ້ໄດ້ໃນຕອນນີ້</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d4">ນາມສະກຸນ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d5">ບໍ່ສາມາດໂຫຼດເພຈໄດ້</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d6">ເປີດດ້ວຍ...</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d7">ເປີດໃນ %1$s</string>
+    <string name="APKTOOL_RENAMED_0x7f1300d8">ຕົວເລືອກເພີ່ມເຕີມ</string>
+    <string name="APKTOOL_RENAMED_0x7f1300fa">ຊື່</string>
+    <string name="APKTOOL_RENAMED_0x7f1300ff">ຕອນນີ້ທ່ານກຳລັງເບິ່ງແບບເຕັມຈໍ. ປັດໄປທາງຊ້າຍ ຫຼືແຕະປຸ່ມຢ້ອນກັບເພື່ອອອກ.</string>
+    <string name="APKTOOL_RENAMED_0x7f130128">ພວກເຮົາກຳລັງມີບັນຫາໃນການຕັ້ງຄ່າ %2$s ໃນ %1$s ໃນຂະນະນີ້. ທ່ານສາມາດລອງໃໝ່ອີກຄັ້ງ, ຫຼື ໃຊ້ %2$s ທີ່ເປັນພາສາອັງກິດ (ສະຫະລັດ ອາເມລິກາ) ໄດ້ໃນຕອນນີ້.</string>
+    <string name="APKTOOL_RENAMED_0x7f130129">ຄາວໜຶ່ງ​ໃນ​ຂະ​ນະ​ທີ່​ພວກ​ເຮົາ​ຕັ້ງ​ຄ່າ %1$s…</string>
+    <string name="APKTOOL_RENAMED_0x7f13012a">ລອງໃໝ່ອີກຄັ້ງ</string>
+    <string name="APKTOOL_RENAMED_0x7f13012b">ສືບຕໍ່ເປັນພາສາອັງກິດ (ສະຫະລັດ)</string>
+    <string name="APKTOOL_RENAMED_0x7f130131">ຍົກເລີກ</string>
+    <string name="APKTOOL_RENAMED_0x7f130145">ປິດ</string>
+    <string name="APKTOOL_RENAMED_0x7f130148">ແຕະເພື່ອເພີ່ມບັດ</string>
+    <string name="APKTOOL_RENAMED_0x7f130174">ລະຫັດໄປສະນີ</string>
+    <string name="APKTOOL_RENAMED_0x7f130220">ເຊື່ອມຕໍ່ແວ່ນຕາຂອງທ່ານແລ້ວ</string>
+    <string name="APKTOOL_RENAMED_0x7f130261">ໂທລະສັບ</string>
+    <string name="APKTOOL_RENAMED_0x7f130265">ຕັ້ງເວລາ</string>
+</resources>

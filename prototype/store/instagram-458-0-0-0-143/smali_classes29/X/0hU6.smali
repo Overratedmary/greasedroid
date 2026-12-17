@@ -1,0 +1,56 @@
+.class public final LX/0hU6;
+.super LX/06Se;
+.source ""
+
+# interfaces
+.implements LX/0sSi;
+
+
+# direct methods
+.method public constructor <init>(Lorg/json/JSONObject;)V
+    .locals 0
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/06Se;-><init>(Lorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Cog()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "participant_igid"
+
+    invoke-virtual {p0, v0}, LX/06Se;->A0D(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final DzK()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "watermark_timestamp_ms"
+
+    invoke-virtual {p0, v0}, LX/06Se;->A0D(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final DzL()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "watermark_timestamp_us"
+
+    invoke-virtual {p0, v0}, LX/06Se;->A0D(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

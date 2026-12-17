@@ -1,0 +1,58 @@
+.class public final LX/0OZK;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0M4E;
+
+.field public final synthetic A01:LX/0HDn;
+
+.field public final synthetic A02:Ljava/util/Map;
+
+
+# direct methods
+.method public constructor <init>(LX/0M4E;LX/0HDn;Ljava/util/Map;)V
+    .locals 0
+
+    iput-object p3, p0, LX/0OZK;->A02:Ljava/util/Map;
+
+    iput-object p1, p0, LX/0OZK;->A00:LX/0M4E;
+
+    iput-object p2, p0, LX/0OZK;->A01:LX/0HDn;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    new-instance v1, LX/0Fhv;
+
+    invoke-direct {v1}, LX/0Fhv;-><init>()V
+
+    iget-object v0, p0, LX/0OZK;->A02:Ljava/util/Map;
+
+    invoke-virtual {v1, v0}, LX/0Fhv;->A01(Ljava/lang/Object;)V
+
+    invoke-virtual {v1}, LX/0Fhv;->A00()LX/0GYN;
+
+    move-result-object v2
+
+    iget-object v0, p0, LX/0OZK;->A00:LX/0M4E;
+
+    iget-object v1, v0, LX/0M4E;->A00:LX/055J;
+
+    iget-object v0, p0, LX/0OZK;->A01:LX/0HDn;
+
+    invoke-static {v0, v2, v1}, LX/0Gfy;->A00(LX/0HDn;LX/0GYN;LX/055J;)Ljava/lang/Object;
+
+    return-void
+.end method

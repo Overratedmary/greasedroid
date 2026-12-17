@@ -1,0 +1,131 @@
+.class public final LX/0JDG;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0aaj;
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:[B
+
+.field public A02:[LX/03dl;
+
+.field public A03:I
+
+.field public A04:J
+
+.field public A05:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final DB3()I
+    .locals 1
+
+    iget v0, p0, LX/0JDG;->A03:I
+
+    return v0
+.end method
+
+.method public final DBB()J
+    .locals 2
+
+    iget-wide v0, p0, LX/0JDG;->A04:J
+
+    return-wide v0
+.end method
+
+.method public final DJi()J
+    .locals 1
+
+    invoke-static {}, LX/0003;->createAndThrow()LX/0003;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final EPo()Z
+    .locals 1
+
+    iget-boolean v0, p0, LX/0JDG;->A05:Z
+
+    return v0
+.end method
+
+.method public final EVQ()Z
+    .locals 2
+
+    iget v1, p0, LX/0JDG;->A00:I
+
+    const/16 v0, 0xc8
+
+    if-ne v1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final HHp(Z)V
+    .locals 0
+
+    iput-boolean p1, p0, LX/0JDG;->A05:Z
+
+    return-void
+.end method
+
+.method public final HWf(I)V
+    .locals 0
+
+    iput p1, p0, LX/0JDG;->A03:I
+
+    return-void
+.end method
+
+.method public final HWh(J)V
+    .locals 0
+
+    iput-wide p1, p0, LX/0JDG;->A04:J
+
+    return-void
+.end method
+
+.method public final HY6(J)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final getStatusCode()I
+    .locals 1
+
+    iget v0, p0, LX/0JDG;->A00:I
+
+    return v0
+.end method
+
+.method public final setStatusCode(I)V
+    .locals 0
+
+    iput p1, p0, LX/0JDG;->A00:I
+
+    return-void
+.end method

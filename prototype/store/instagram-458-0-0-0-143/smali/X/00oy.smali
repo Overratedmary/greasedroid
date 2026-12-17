@@ -1,0 +1,88 @@
+.class public abstract LX/00oy;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Ljava/lang/Integer;)Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    .line 1
+    .line 2
+    .line 3
+    move-result p0
+
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    if-eq p0, v0, :cond_3
+
+    .line 6
+    .line 7
+    const/4 v0, 0x2
+
+    .line 8
+    if-eq p0, v0, :cond_2
+
+    .line 9
+    .line 10
+    const/4 v0, 0x3
+
+    .line 11
+    if-eq p0, v0, :cond_1
+
+    .line 12
+    .line 13
+    const/4 v0, 0x4
+
+    .line 14
+    if-eq p0, v0, :cond_0
+
+    .line 15
+    .line 16
+    const-string v0, "CREATE"
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_0
+    const-string/jumbo v0, "RELEASE"
+
+    .line 20
+    .line 21
+    .line 22
+    return-object v0
+
+    .line 23
+    :cond_1
+    const-string/jumbo v0, "RESET"
+
+    .line 24
+    .line 25
+    .line 26
+    return-object v0
+
+    .line 27
+    :cond_2
+    const-string/jumbo v0, "STOP"
+
+    .line 28
+    .line 29
+    .line 30
+    return-object v0
+
+    .line 31
+    :cond_3
+    const-string/jumbo v0, "START"
+
+    .line 32
+    .line 33
+    .line 34
+    return-object v0
+.end method

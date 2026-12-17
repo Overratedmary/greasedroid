@@ -1,0 +1,107 @@
+.class public final LX/0lBT;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0psP;
+
+
+# instance fields
+.field public final A00:LX/0dER;
+
+.field public final synthetic A01:LX/0iU0;
+
+
+# direct methods
+.method public constructor <init>(LX/0dER;LX/0iU0;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0lBT;->A01:LX/0iU0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0lBT;->A00:LX/0dER;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final FPZ()V
+    .locals 4
+
+    iget-object v3, p0, LX/0lBT;->A01:LX/0iU0;
+
+    iget-object v0, v3, LX/0iU0;->A05:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    iget-object v0, v3, LX/0iU0;->A00:Lcom/facebook/smartcapture/download/IgVoltronAndNmlModulesDownloader;
+
+    if-eqz v0, :cond_0
+
+    if-eqz v1, :cond_0
+
+    monitor-enter v3
+
+    :try_start_0
+    iget-object v2, v3, LX/0iU0;->A08:Ljava/util/Map;
+
+    iget-object v1, p0, LX/0lBT;->A00:LX/0dER;
+
+    sget-object v0, LX/0d5J;->A03:LX/0d5J;
+
+    invoke-interface {v2, v1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v3}, LX/0iU0;->A01(LX/0iU0;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v3
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v3
+
+    throw v0
+
+    :cond_0
+    return-void
+.end method
+
+.method public final bridge synthetic FPa(Ljava/lang/Object;)V
+    .locals 4
+
+    iget-object v3, p0, LX/0lBT;->A01:LX/0iU0;
+
+    monitor-enter v3
+
+    :try_start_0
+    iget-object v2, v3, LX/0iU0;->A08:Ljava/util/Map;
+
+    iget-object v1, p0, LX/0lBT;->A00:LX/0dER;
+
+    sget-object v0, LX/0d5J;->A02:LX/0d5J;
+
+    invoke-interface {v2, v1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v3}, LX/0iU0;->A00(LX/0iU0;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v3
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v3
+
+    throw v0
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/camera_settings_gallery_type_main_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/camera_settings_gallery_type_header" android:text="@string/APKTOOL_RENAMED_0x7f130072" style="@style/CameraSettingsHeader" />
+    <RadioButton android:id="@id/camera_settings_gallery_type_radio_classic" android:text="@string/APKTOOL_RENAMED_0x7f13006f" style="@style/CameraSettingsRadioRow" />
+    <RadioButton android:id="@id/camera_settings_gallery_type_radio_gallerykit" android:text="@string/APKTOOL_RENAMED_0x7f130071" style="@style/CameraSettingsRadioRow" />
+    <TextView android:text="@string/APKTOOL_RENAMED_0x7f130070" style="@style/CameraSettingsFooter" />
+</LinearLayout>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">Baigs galioti po %1$d min.</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">Reikia peržiūrėti %1$d užduotį</item>
+        <item quantity="few">Reikia peržiūrėti %1$d užduotis</item>
+        <item quantity="other">Reikia peržiūrėti %1$d užduočių</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="one">%1$d įtrauktas</item>
+        <item quantity="few">%1$d įtraukti</item>
+        <item quantity="other">%1$d įtraukta</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">Reikia peržiūrėti %1$d užduotį</item>
+        <item quantity="few">Reikia peržiūrėti %1$d užduotis</item>
+        <item quantity="other">Reikia peržiūrėti %1$d užduočių</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d jungtis</item>
+        <item quantity="few">%1$d jungtys</item>
+        <item quantity="other">%1$d jungčių</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="one">%1$d paskyra</item>
+        <item quantity="few">%1$d paskyros</item>
+        <item quantity="other">%1$d paskyrų</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">Kainų parinktys: %1$d keliautojas</item>
+        <item quantity="few">Kainų parinktys: %1$d keliautojai</item>
+        <item quantity="other">Kainų parinktys: %1$d keliautojų</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d rankinio bagažo krepšys</item>
+        <item quantity="few">%1$d rankinio bagažo krepšiai</item>
+        <item quantity="other">%1$d rankinio bagažo krepšių</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">%1$d oro linijos</item>
+        <item quantity="few">%1$d oro linijos</item>
+        <item quantity="other">%1$d oro linijų</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">%1$d sustojimas</item>
+        <item quantity="few">%1$d sustojimai</item>
+        <item quantity="other">%1$d sustojimų</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="one">Pasirinkti %1$d vaizdą</item>
+        <item quantity="few">Pasirinkti %1$d vaizdus</item>
+        <item quantity="other">Pasirinkti %1$d vaizdų</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">Laikina kortelė baigs galioti po %1$d val.</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="one">%1$d automobilis</item>
+        <item quantity="few">%1$d automobiliai</item>
+        <item quantity="other">%1$d automobilių</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">%1$d didelis krepšys</item>
+        <item quantity="few">%1$d dideli krepšiai</item>
+        <item quantity="other">%1$d didelių krepšių</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="one">Įskaičiuotas %1$s km</item>
+        <item quantity="few">Įskaičiuoti %1$s km</item>
+        <item quantity="other">Įskaičiuota %1$s km</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="one">Įskaičiuota %1$s mylia</item>
+        <item quantity="few">Įskaičiuotos %1$s mylios</item>
+        <item quantity="other">Įskaičiuota %1$s mylių</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="one">%1$d sėdima vieta</item>
+        <item quantity="few">%1$d sėdimos vietos</item>
+        <item quantity="other">%1$d sėdimų vietų</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">Žr. visus %1$d automobilį</item>
+        <item quantity="few">Žr. visus %1$d automobilius</item>
+        <item quantity="other">Žr. visus %1$d automobilių</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">%1$d maža rankinė</item>
+        <item quantity="few">%1$d mažos rankinės</item>
+        <item quantity="other">%1$d mažų rankinių</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d prekė</item>
+        <item quantity="few">%1$d prekės</item>
+        <item quantity="other">%1$d prekių</item>
+    </plurals>
+</resources>

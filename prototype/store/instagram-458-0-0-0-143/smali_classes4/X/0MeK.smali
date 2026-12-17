@@ -1,0 +1,177 @@
+.class public final LX/0MeK;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Gql;
+
+
+# static fields
+.field public static final A00:LX/0MeK;
+
+.field public static final A01:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LX/0MeK;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0MeK;->A00:LX/0MeK;
+
+    const-string v2, "com.instagram.barcelona.creation.model.ImageUrlTypeAlias_Helper"
+
+    const/16 v1, 0xb
+
+    new-instance v0, LX/09Lv;
+
+    invoke-direct {v0, v1}, LX/09Lv;-><init>(I)V
+
+    invoke-static {v2, v0}, LX/00nG;->A00(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)LX/00nK;
+
+    move-result-object v0
+
+    sput-object v0, LX/0MeK;->A01:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+    .locals 2
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    instance-of v0, p1, LX/0uhh;
+
+    if-eqz v0, :cond_1
+
+    check-cast p1, LX/0uhh;
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {p1}, LX/0uhh;->Ag3()Lkotlinx/serialization/json/JsonElement;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/02er;->A00(Ljava/lang/String;)LX/06s3;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/02ew;->A00(LX/06s3;)Lcom/instagram/common/typedurl/SimpleImageUrl;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const/16 v0, 0x12d
+
+    invoke-static {v0}, LX/0005;->A00(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v0, LX/055c;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1
+    const/16 v0, 0x21
+
+    invoke-static {v0}, LX/0005;->A00(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v0, LX/055c;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+    .locals 1
+
+    sget-object v0, LX/0MeK;->A01:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+    .locals 2
+
+    check-cast p2, Lcom/instagram/common/typedurl/ImageUrl;
+
+    invoke-static {p1}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/019I;->A0Y(Ljava/lang/Object;)V
+
+    instance-of v0, p1, LX/02Ag;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, LX/02Ag;
+
+    if-eqz p1, :cond_0
+
+    new-instance v1, Ljava/io/StringWriter;
+
+    invoke-direct {v1}, Ljava/io/StringWriter;-><init>()V
+
+    sget-object v0, LX/02cv;->A00:LX/02db;
+
+    invoke-virtual {v0, v1}, LX/02db;->A00(Ljava/io/Writer;)LX/06s2;
+
+    move-result-object v0
+
+    invoke-static {v0, p2}, LX/02ew;->A01(LX/06s2;Lcom/instagram/common/typedurl/ImageUrl;)V
+
+    invoke-virtual {v0}, LX/06s2;->close()V
+
+    invoke-static {v1}, LX/019I;->A0A(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v0, LX/05jS;->A01:LX/08am;
+
+    invoke-virtual {v0, v1}, LX/08am;->A04(Ljava/lang/String;)Lkotlinx/serialization/json/JsonElement;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, LX/02Ag;->An1(Lkotlinx/serialization/json/JsonElement;)V
+
+    return-void
+
+    :cond_0
+    const/16 v0, 0x22
+
+    invoke-static {v0}, LX/0005;->A00(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v0, LX/055c;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

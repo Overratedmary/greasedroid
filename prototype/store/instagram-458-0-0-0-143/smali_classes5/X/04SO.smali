@@ -1,0 +1,64 @@
+.class public final LX/04SO;
+.super LX/06Ka;
+.source ""
+
+# interfaces
+.implements LX/0qQJ;
+
+
+# instance fields
+.field public final synthetic A00:Lkotlin/jvm/functions/Function1;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/Function1;)V
+    .locals 1
+
+    iput-object p1, p0, LX/04SO;->A00:Lkotlin/jvm/functions/Function1;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, p0, LX/06Ka;->A03:LX/06Ka;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, LX/06Ka;->A00:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AGJ(LX/0Mqj;)V
+    .locals 1
+
+    iget-object v0, p0, LX/04SO;->A00:Lkotlin/jvm/functions/Function1;
+
+    invoke-interface {v0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final synthetic DLl()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic DMV()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ERF()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

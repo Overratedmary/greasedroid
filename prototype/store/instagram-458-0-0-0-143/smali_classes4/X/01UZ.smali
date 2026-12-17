@@ -1,0 +1,21 @@
+.class public final LX/01UZ;
+.super LX/0EBN;
+.source ""
+
+
+# instance fields
+.field public final A00:Lcom/instagram/common/session/UserSession;
+
+
+# direct methods
+.method public constructor <init>(Lcom/instagram/common/session/UserSession;)V
+    .locals 1
+
+    sget-object v0, LX/01Ro;->A0D:LX/01Ro;
+
+    invoke-direct {p0, v0}, LX/01J1;-><init>(LX/01Ro;)V
+
+    iput-object p1, p0, LX/01UZ;->A00:Lcom/instagram/common/session/UserSession;
+
+    return-void
+.end method

@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="__external__gallery_delete_confirm_dialog_message_items">
+        <item quantity="one">[Delete %1$d item?#6b82c77cdde75038b7d2f4cb19b718ad:1]</item>
+        <item quantity="other">[Delete %1$d items?#fc22fc833096d5529c0e8e78cd33ad42:1]</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_failed_items">
+        <item quantity="one">"[Couldn't delete %1$d item.#b0ec990cee8be13a3fce675e2d8690f7:1]"</item>
+        <item quantity="other">"[Couldn't delete %1$d items.#4c23760647a2066965a57ff6d21a0a70:1]"</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_limit">
+        <item quantity="one">[You can delete %1$d photo or video at a time.#7414b476660a56d6ab5625eee83cb894:1]</item>
+        <item quantity="other">[You can delete up to %1$d photos and videos at a time.#445d576916e8c69caced5ec46e88b928:1]</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit">
+        <item quantity="one">[You can share up to %1$d photo or video at a time.#03ce217a096cd37fd6f8969fa1f25e14:1]</item>
+        <item quantity="other">[You can share up to %1$d photos and videos at a time.#eab9c2951aa85822cb24de1a0ec5181f:1]</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_post">
+        <item quantity="one">[You can share up to %1$d photo or video in one post.#2f5a8d1d249a4a487cda0a461e5d3664:1]</item>
+        <item quantity="other">[You can share up to %1$d photos and videos in one post.#78416b65a04bddc7c67f84dd9f1a8c3e:1]</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_stories">
+        <item quantity="one">[You can share up to %1$d photo or video to your story.#d3c1d047dedba07fba1c3bc46630bb22:1]</item>
+        <item quantity="other">[You can share up to %1$d photos and videos to your story.#8d862a98d8030a39f1197a368b819dc7:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="one">[%1$dd ago#84e653356a4b7e12c99cecc5b9f5c00c:1]</item>
+        <item quantity="other">[%1$dd ago#f5ec065222f91180278e123a865ccdaf:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="one">[%1$dh ago#dfbc7b6626f64f2164ab61acfdfa947c:1]</item>
+        <item quantity="other">[%1$dh ago#8765768f63ea86c9ad86f905ee034c5f:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="one">[%1$dm ago#679bae49d9549a81d52a1868f508ec6d:1]</item>
+        <item quantity="other">[%1$dm ago#5c7a82eccbdbd9865071d599d24592a9:1]</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">[%1$d browser task#719576175dee80336f7cf3c200daff85:1]</item>
+        <item quantity="other">[%1$d browser tasks#77a31e12b5fba81c91c0d1962fc310ff:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">[Expires in %1$d hour#1b8b67e784db468cd00e9095bb9d5dfe:1]</item>
+        <item quantity="other">[Expires in %1$d hours#4760bc892292cc98572cc3b2cac86d30:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">[Expires in %1$d minute#ffddd1c11930b0430f65c3a10d60f378:1]</item>
+        <item quantity="other">[Expires in %1$d minutes#49b48d2f6d6b1dafb32ab59719e566a1:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">[A task needs review#c849896857b3781ccd15cb148b1f0e9e:1]</item>
+        <item quantity="other">[%1$d tasks need review#a710f77696c0997e8768eda9269ba2f6:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="other">[%1$d included#32612a9d14ac5b40443e23d8fb0d6e29:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">[%1$d passenger#679c94786c031a04ad90bf92ff6b6397:1]</item>
+        <item quantity="other">[%1$d passengers#f344bd55979ec9cea56e93697045e9fe:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">[%1$d task needs review#3604e2721c59bdb36fa2ded798120c38:1]</item>
+        <item quantity="other">[%1$d tasks need review#95988b907f7a5174e3a91f89f5ae8855:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">[%1$d item#6403b925caecce74e04d2bbed8aec42f:1]</item>
+        <item quantity="other">[%1$d items#568158f34d67da33529b881fef5c16ae:1]</item>
+    </plurals>
+    <plurals name="hatch_card_pdp_rating_summary">
+        <item quantity="one">[%1$s · %2$d review#8770dcfd5d98e3d0db6b6fbb8f9e26bd:1]</item>
+        <item quantity="other">[%1$s · %2$d reviews#67d5281568476678ef9b851ffacddf37:1]</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">[%1$d connector#2ad9a38670d965d24f3ad1a6c1b8cd32:1]</item>
+        <item quantity="other">[%1$d connectors#724fcd3f33cdfaf3b15d504513a777f6:1]</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="one">[%1$d account#1dc29bf1b7552262596057f94075b516:1]</item>
+        <item quantity="other">[%1$d accounts#3f605a6afdb9a98ce71c9dd92cbddd06:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_bags_included">
+        <item quantity="one">[%1$d included#3848c6a0025093175a0af4918af50284:1]</item>
+        <item quantity="other">[%1$d included#b0c8c8eab7e2d824ad02e914417d44c3:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">[Fare options: %1$d traveler#034cb14af9b493eeaaac38761d87090a:1]</item>
+        <item quantity="other">[Fare options: %1$d travelers#5bd4f556d43cce8666faff66ada98b76:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">[%1$d carry-on bag#0148602b9bcec46b2493b701f8a8356a:1]</item>
+        <item quantity="other">[%1$d carry-on bags#f7bed4225c513ee3170f28920681c9a2:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">[%1$d checked bag#f600230a47ed9fd56681fc5f6613bfba:1]</item>
+        <item quantity="other">[%1$d checked bags#cb5e49673826e898a40388fc78f1565e:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">[%1$d airline#ff972ea09eb8825dbb0143a64e0546ac:1]</item>
+        <item quantity="other">[%1$d airlines#54242b5f9fd86a8827a07d16c9dbe7b8:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_results_travelers">
+        <item quantity="one">[%1$d traveler#189220199e597b1aed25783c66f3e182:1]</item>
+        <item quantity="other">[%1$d travelers#b3207b419abe43e9aaee47964d597693:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">[%1$d stop#6d2d9e10d2b3557d3cb93fa96df88d90:1]</item>
+        <item quantity="other">[%1$d stops#8778dfbaa35c3df6229f40f08c4d96eb:1]</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">[%1$d stop#cc59ddd189416e2ec98bde7e9e0e9312:1]</item>
+        <item quantity="other">[%1$d stops#6f2dac54d1cecca3dfcfafdd0d5e7a1f:1]</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="one">[Choose %1$d image#d04fed6bb1e53f3015790946d853dae7:1]</item>
+        <item quantity="other">[Choose %1$d images#4d074922547beb60d8b25addda50248a:1]</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">[Option %1$s#c59f17e16aaccc53c7500dbc66a91ae7:1]</item>
+        <item quantity="other">[Options %1$s#2a743113642363d7e25cae01711e7d0f:1]</item>
+    </plurals>
+    <plurals name="hatch_media_grid_more_images">
+        <item quantity="one">[%1$d more image#f67f02efb140239c5424a06f2bbdc2c1:1]</item>
+        <item quantity="other">[%1$d more images#84b6597884e384ebed84ddca37b6a2ef:1]</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">[Free returns for %1$d day#4787166261abe2baa119f5aab46bdb41:1]</item>
+        <item quantity="other">[Free returns for %1$d days#ff43c6a7d3434755c6be2d666cb4c5c6:1]</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="one">[Free %1$d-day returns#43f4d0b98f61ea86d71fee3b498db0ef:1]</item>
+        <item quantity="other">[Free %1$d-day returns#5e46d749b58b146fbe5271f54361c4e6:1]</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="one">[%1$d-day returns#712cf9d8b7f111343c8b1bf76390864e:1]</item>
+        <item quantity="other">[%1$d-day returns#094075cb3c2a10f25d0605ae0a38ae09:1]</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">[Temporary card expires in %1$d hour#ee731ee8feb3bda858553ca6a5ac64f2:1]</item>
+        <item quantity="other">[Temporary card expires in %1$d hours#810702b36468faf6c275e64e457fc949:1]</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">[%1$d item#8ed52bd0fd0f01e5319eb4c5c23496e0:1]</item>
+        <item quantity="other">[%1$d items#f8f3e47b715b8a007f629b66889a5168:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="one">[%1$d car#587dec9562bf0f99c2c77e0fa485f460:1]</item>
+        <item quantity="other">[%1$d cars#d7db6322aee457785cbd9072f412942a:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">[%1$d large bag#98ebd993d0eb555cf8f2454d200b9761:1]</item>
+        <item quantity="other">[%1$d large bags#69dead45370f82c2068bcc44f15a52e0:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="one">[%1$s km included#c9c57464684f885113e01a3c00a47479:1]</item>
+        <item quantity="other">[%1$s km included#c6a072522f91bb6ddd569913628bb923:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="one">[%1$s mi included#6c674065c2499b5ae45ac658489f5f6e:1]</item>
+        <item quantity="other">[%1$s mi included#49ca1863819553b091fe19d502c23f43:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="one">[%1$d seat#c11e9f30780e83a35efd5af7808f0d24:1]</item>
+        <item quantity="other">[%1$d seats#132a253816f62d52a8a71e6f1657c62e:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">[See %1$d car#dfc0f9ef33a9c8dca6144b1db511115f:1]</item>
+        <item quantity="other">[See all %1$d cars#a95c6d90dbdeb05e671d24de35b4bf25:1]</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">[%1$d small bag#f690bc40d5ab48c44fbba3aa7e88e524:1]</item>
+        <item quantity="other">[%1$d small bags#94be1522fc87e15735e2ae261432cfbe:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="one">[+%1$d more#992ee85d1b2f645c30d5fa23f59b5834:1]</item>
+        <item quantity="other">[+%1$d more#b7827584b15089cacb64ebb978c19242:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_summary">
+        <item quantity="one">[%1$s · %2$d item#6535a8f7f9d6c4086d2f18c91af7ad08:1]</item>
+        <item quantity="other">[%1$s · %2$d items#1bd93001abb6ea8060f50dd86eb91474:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">[%1$d item#b5fe63bf09dc7d2c9a74b76374d2b8c3:1]</item>
+        <item quantity="other">[%1$d items#580abecb51b81488ceb15223b8908d9d:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_optional_up_to">
+        <item quantity="one">[Optional · up to %1$d#beec7954ccf68604ba8ae9f7930858a5:1]</item>
+        <item quantity="other">[Optional · up to %1$d#9cc6e5f4f11b87b26ff4a679cafa9911:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_at_least">
+        <item quantity="one">[Required · choose at least %1$d#88fb9936532ce176e3ff357c01809591:1]</item>
+        <item quantity="other">[Required · choose at least %1$d#aaf73f34320fdc7edba7c6337e73f923:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_exactly">
+        <item quantity="one">[Required · choose %1$d#fa48bb44b77718970ef1be26fbe00950:1]</item>
+        <item quantity="other">[Required · choose %1$d#b7d066a336d01ea55f989d60a24edddc:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_range">
+        <item quantity="one">[Required · choose %1$d to %2$d#def633a5bd149e826b04c621faffec55:1]</item>
+        <item quantity="other">[Required · choose %1$d to %2$d#ff398a7d0d4baea0c946657e6b54d4ff:1]</item>
+    </plurals>
+    <plurals name="hatch_video_grid_more_videos">
+        <item quantity="one">[%1$d more video#c0b8d176471cf925f5a56e4a50b527fe:1]</item>
+        <item quantity="other">[%1$d more videos#770bf38236b0ceb067571f3f1634bb73:1]</item>
+    </plurals>
+    <plurals name="hatch_workspace_folder_items">
+        <item quantity="one">[%1$d item#7d4a70c132a1c397522bc2b5aaa0496a:1]</item>
+        <item quantity="other">[%1$d items#c24a678b47828f21d88a571846af811d:1]</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="one">[Follow all (%1$d)#1f97f0877eae4aad8d35c3568c85a14f:1]</item>
+        <item quantity="other">[Follow all (%1$d)#514cb8bfc9cddca5117811e1f995641c:1]</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="one">[Follow (%1$d)#269f976b5889554c71d306e61d720a4c:1]</item>
+        <item quantity="other">[Follow (%1$d)#c5bafaf967871a1a4eaf7fd2eba7c903:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">[Every %1$d hour#e8df0c0484d1d76bfaa16511e4c467fc:1]</item>
+        <item quantity="other">[Every %1$d hours#4e3ecccad98092f40029160a36ca1281:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">[Every %1$d minute#85a5ab7abc76aa1a3acf3137af3b73a1:1]</item>
+        <item quantity="other">[Every %1$d minutes#5154b5fcd16e987a2cfbcd2126e4eb9f:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">[Every %1$d second#021d2414c5c0a4778be61d79100f1fa0:1]</item>
+        <item quantity="other">[Every %1$d seconds#6f865fb333246d73e4ac27c973cb41a8:1]</item>
+    </plurals>
+</resources>

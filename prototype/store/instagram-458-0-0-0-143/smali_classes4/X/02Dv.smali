@@ -1,0 +1,166 @@
+.class public final LX/02Dv;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Muq;
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+.field public A01:LX/004Q;
+
+
+# virtual methods
+.method public final GnG(LX/0Nbp;LX/04Nn;Ljava/util/List;Ljava/util/Map;LX/1aXn;LX/1aXn;Lkotlin/jvm/functions/Function3;Z)LX/0GbK;
+    .locals 6
+
+    invoke-static {p4}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {p1}, LX/019I;->A0Y(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/019I;->A0P(Ljava/lang/Object;)V
+
+    invoke-static {p5}, LX/019I;->A0S(Ljava/lang/Object;)V
+
+    const-string v0, "direct_v2_thread_id"
+
+    invoke-interface {p4, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    sget-object v3, LX/0Dac;->A00:LX/0Dac;
+
+    sget-object v2, LX/05ma;->A05:LX/05mc;
+
+    iget-object v1, p0, LX/02Dv;->A00:Lcom/instagram/common/session/UserSession;
+
+    iget-object v0, p2, LX/04Nn;->A02:Ljava/lang/String;
+
+    invoke-virtual {v2, v1, v0}, LX/05mc;->A01(Lcom/instagram/common/session/UserSession;Ljava/lang/String;)LX/05ma;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v0}, LX/07Bm;->parse(LX/06s3;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0Jfj;
+
+    if-eqz v0, :cond_0
+
+    iget-object v5, v0, LX/0Jfj;->A00:Ljava/lang/String;
+
+    :goto_0
+    if-eqz v4, :cond_3
+
+    if-eqz v5, :cond_3
+
+    const-string v1, "replace"
+
+    iget-object v0, p2, LX/04Nn;->A00:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {p5, v4, p1}, LX/1aXn;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0Ncn;
+
+    if-nez v0, :cond_1
+
+    sget-object v1, LX/07Ut;->A00:LX/07Ut;
+
+    return-object v1
+
+    :cond_0
+    const/4 v5, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v3, p0, LX/02Dv;->A01:LX/004Q;
+
+    invoke-interface {v0}, LX/0Ncn;->CKB()Lcom/instagram/model/direct/DirectThreadKey;
+
+    move-result-object v0
+
+    check-cast v3, Lcom/instagram/direct/store/impl/DirectThreadStoreImpl;
+
+    monitor-enter v3
+
+    :try_start_0
+    invoke-virtual {v3, v0}, Lcom/instagram/direct/store/impl/DirectThreadStoreImpl;->A0b(Lcom/instagram/model/direct/DirectThreadKey;)LX/06Cg;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2
+
+    iget-object v0, v2, LX/06Cg;->A09:LX/05rF;
+
+    iget-object v1, v0, LX/05rF;->A02:LX/05pC;
+
+    monitor-enter v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    :try_start_1
+    iput-object v5, v1, LX/05pC;->A1k:Ljava/lang/String;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :try_start_2
+    monitor-exit v1
+
+    if-eqz p8, :cond_2
+
+    invoke-static {v3, v2}, Lcom/instagram/direct/store/impl/DirectThreadStoreImpl;->A0T(Lcom/instagram/direct/store/impl/DirectThreadStoreImpl;LX/06Cg;)V
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    :cond_2
+    :goto_1
+    monitor-exit v3
+
+    new-instance v0, LX/0Hgs;
+
+    invoke-direct {v0, v4}, LX/0Hgs;-><init>(Ljava/lang/String;)V
+
+    new-instance v1, LX/0EhG;
+
+    invoke-direct {v1, v0}, LX/0EhG;-><init>(LX/0Gbi;)V
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    :try_start_3
+    monitor-exit v3
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    throw v0
+
+    :cond_3
+    sget-object v1, LX/07Uu;->A00:LX/07Uu;
+
+    return-object v1
+.end method

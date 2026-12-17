@@ -1,0 +1,49 @@
+.class public final LX/0o1l;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:Landroidx/biometric/BiometricFragment;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/biometric/BiometricFragment;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0o1l;->A00:Landroidx/biometric/BiometricFragment;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, LX/0o1l;->A00:Landroidx/biometric/BiometricFragment;
+
+    iget-object v2, v0, Landroidx/biometric/BiometricFragment;->A01:LX/0h5b;
+
+    iget-object v1, v2, LX/0h5b;->A04:LX/0j3O;
+
+    if-nez v1, :cond_0
+
+    const/4 v0, 0x0
+
+    new-instance v1, LX/0E75;
+
+    invoke-direct {v1, v2, v0}, LX/0E75;-><init>(Ljava/lang/Object;I)V
+
+    iput-object v1, v2, LX/0h5b;->A04:LX/0j3O;
+
+    :cond_0
+    invoke-virtual {v1}, LX/0j3O;->A00()V
+
+    return-void
+.end method

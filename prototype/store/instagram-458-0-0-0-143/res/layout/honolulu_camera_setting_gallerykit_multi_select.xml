@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/camera_settings_gallerykit_multi_select_main_layout" android:visibility="gone" style="@style/CameraSettingsSwitchRow"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/CameraSettingsSwitchRowTexts">
+        <TextView android:text="@string/APKTOOL_RENAMED_0x7f130074" style="@style/CameraSettingsSwitchRowTitle" />
+        <TextView android:text="@string/APKTOOL_RENAMED_0x7f130073" style="@style/CameraSettingsSwitchRowDescription" />
+    </LinearLayout>
+    <Switch android:id="@id/camera_settings_gallerykit_multi_select_switch" style="@style/CameraSettingsSwitch" />
+</LinearLayout>

@@ -1,0 +1,30 @@
+.class public final synthetic LX/10ok;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0ziR;
+
+
+# direct methods
+.method public synthetic constructor <init>(LX/0ziR;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/10ok;->A00:LX/0ziR;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    return-void
+.end method

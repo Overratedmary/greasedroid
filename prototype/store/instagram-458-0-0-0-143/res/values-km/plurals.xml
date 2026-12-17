@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d ថ្ងៃមុន</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d ម៉ោងមុន</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d នាទីមុន</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">កិច្ចការកម្មវិធី​រុករក​តាមអ៊ីនធឺណិត %1$d</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">ផុតកំណត់​ក្នុង​រយៈពេល %1$d ម៉ោង</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">ផុត​កំណត់​ក្នុង​រយៈពេល %1$d នាទី</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="other">កិច្ចការ %1$d ត្រូវការ​ការពិនិត្យមើល</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="other">បាន​រួម​បញ្ចូល %1$d</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">អ្នកដំណើរ %1$d នាក់</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="other">កិច្ចការ %1$d ត្រូវការ​ការពិនិត្យមើល</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="other">ទំនិញ %1$d មុខ</item>
+    </plurals>
+    <plurals name="hatch_card_pdp_rating_summary">
+        <item quantity="other">%1$s · ការវាយតម្លៃ %2$d</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">ឧបករណ៍ភ្ជាប់ចំនួន %1$d</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="other">គណនី %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_bags_included">
+        <item quantity="other">បាន​រួម​បញ្ចូល %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="other">ជម្រើស​តម្លៃ៖ អ្នក​ធ្វើ​ដំណើរ %1$d នាក់</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">កាបូបយួរដៃ %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">អីវ៉ាន់ផ្ញើចំនួន %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="other">ក្រុមហ៊ុនអាកាសចរណ៍ %1$d</item>
+    </plurals>
+    <plurals name="hatch_flight_results_travelers">
+        <item quantity="other">អ្នកធ្វើដំណើរ %1$d នាក់</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d ចំណត</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">ការឈប់ %1$d ដង</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="other">ជ្រើសរើស​រូបភាព %1$d</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">ជម្រើស %1$s</item>
+    </plurals>
+    <plurals name="hatch_media_grid_more_images">
+        <item quantity="other">រូបភាព %1$d ទៀត</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">ការ​បញ្ជូន​ទំនិញ​មកវិញឥតគិតថ្លៃរយៈពេល %1$d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="other">ការ​បញ្ជូន​ទំនិញ​មកវិញក្នុង​ពេល %1$d ថ្ងៃ​ដោយឥតគិតថ្លៃ</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">ការ​បញ្ជូន​ទំនិញ​មកវិញក្នុងរយៈពេល %1$d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">កាតបណ្ដោះអាសន្នផុតកំណត់ក្នុងរយៈពេល %1$d ម៉ោង</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">ទំនិញ %1$d មុខ</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="other">រថយន្ត %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="other">កាបូបធំ %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="other">បាន​រួម​បញ្ចូល %1$s គីឡូម៉ែត្រ</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="other">បាន​រួម​បញ្ចូល %1$s ម៉ាយល៍</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="other">កៅអី %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="other">មើល​រថយន្ដទាំង %1$d</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="other">កាបូបតូច %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="other">%1$d ទៀត</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_summary">
+        <item quantity="other">%1$s · ទំនិញ %2$d មុខ</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">ទំនិញ %1$d មុខ</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_optional_up_to">
+        <item quantity="other">ជាជម្រើស · រហូត​ដល់ %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_at_least">
+        <item quantity="other">តម្រូវ · ជ្រើសរើសយ៉ាងហោចណាស់ %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_exactly">
+        <item quantity="other">តម្រូវ · ជ្រើសរើស %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_range">
+        <item quantity="other">តម្រូវ · ជ្រើសរើស %1$d ដល់ %2$d</item>
+    </plurals>
+    <plurals name="hatch_video_grid_more_videos">
+        <item quantity="other">វីដេអូ %1$d ទៀត</item>
+    </plurals>
+    <plurals name="hatch_workspace_folder_items">
+        <item quantity="other">ធាតុ %1$d</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">រៀងរាល់ %1$d ម៉ោង</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">រៀងរាល់ %1$d នាទី</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">រៀងរាល់ %1$d វិនាទី</item>
+    </plurals>
+</resources>

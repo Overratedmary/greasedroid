@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="top" android:orientation="vertical" android:background="@color/camera_settings_background" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="@dimen/abc_action_bar_elevation_material"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/action_bar_centered_headers_homecoming_opt_in_icon_size_with_padding">
+        <ImageButton android:layout_gravity="start|center" android:id="@id/camera_settings_close_button" android:background="@null" android:padding="@dimen/account_discovery_bottom_gap" android:layout_width="@dimen/abc_alert_dialog_button_dimen" android:layout_height="@dimen/abc_alert_dialog_button_dimen" android:src="@drawable/camera_settings_back_arrow_24" android:tint="@color/camera_settings_control_selected" android:contentDescription="@string/APKTOOL_RENAMED_0x7f130062" android:layout_marginStart="@dimen/abc_action_bar_elevation_material" android:stateListAnimator="@animator/camera_settings_close_button_press" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/camera_settings_control_selected" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/camera_settings_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f130089" android:maxLines="1" android:layout_marginStart="@dimen/action_button_min_width" android:layout_marginEnd="@dimen/abc_floating_window_z" />
+    </FrameLayout>
+    <ScrollView android:id="@id/camera_settings_scroll_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/camera_settings_menu_item_container" android:paddingBottom="48.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@drawable/camera_settings_section_band" android:showDividers="middle">
+            <include layout="@layout/honolulu_camera_setting_default_camera_mode" />
+            <include layout="@layout/honolulu_camera_setting_qr_code_scan" />
+            <include layout="@layout/honolulu_camera_setting_gallery_type" />
+            <include layout="@layout/honolulu_camera_setting_gallery_open_transition" />
+            <include layout="@layout/honolulu_camera_setting_gallerykit_multi_select" />
+            <include layout="@layout/honolulu_camera_setting_surface_type" />
+            <include layout="@layout/honolulu_camera_setting_jpeg_r" />
+            <include layout="@layout/honolulu_camera_setting_video_zoom" />
+            <include layout="@layout/honolulu_camera_setting_open_fade_in" />
+            <include layout="@layout/honolulu_camera_setting_countdown_flash" />
+            <include layout="@layout/honolulu_camera_setting_timer_durations" />
+            <include layout="@layout/honolulu_camera_setting_volume_key_shutter" />
+            <include layout="@layout/honolulu_camera_setting_front_camera_flash_and_low_light" />
+            <include layout="@layout/honolulu_camera_setting_low_light_boost" />
+            <include layout="@layout/honolulu_camera_setting_camera_extension_retry" />
+            <include layout="@layout/honolulu_camera_setting_dual_transition" />
+            <include layout="@layout/honolulu_camera_setting_paused_camera_blur" />
+            <include layout="@layout/honolulu_camera_setting_layout_tool" />
+            <include layout="@layout/honolulu_camera_setting_hdr_white" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="date_time_picker_dialog" format="string">L|15554|4A0|6273</item>
+    <item type="layout" name="fbpay_bottom_sheet_fragment" format="string">L|159F4|828|5232</item>
+</resources>

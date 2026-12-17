@@ -1,0 +1,57 @@
+.class public final LX/0nRM;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:I
+
+.field public final synthetic A01:LX/0YZS;
+
+
+# direct methods
+.method public constructor <init>(LX/0YZS;I)V
+    .locals 0
+
+    iput-object p1, p0, LX/0nRM;->A01:LX/0YZS;
+
+    iput p2, p0, LX/0nRM;->A00:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, LX/0nRM;->A01:LX/0YZS;
+
+    iget-object v2, v0, LX/0YZS;->A02:LX/0X4v;
+
+    if-nez v2, :cond_0
+
+    const-string v0, "cameraPreview"
+
+    invoke-static {v0}, LX/019I;->A0l(Ljava/lang/String;)V
+
+    invoke-static {}, LX/0003;->createAndThrow()LX/0003;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    iget v1, p0, LX/0nRM;->A00:I
+
+    const v0, 0x536ea424
+
+    invoke-static {v2, v1, v0}, LX/05ja;->A0V(Landroid/view/View;II)V
+
+    return-void
+.end method

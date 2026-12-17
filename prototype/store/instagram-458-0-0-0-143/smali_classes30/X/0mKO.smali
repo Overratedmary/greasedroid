@@ -1,0 +1,35 @@
+.class public final LX/0mKO;
+.super LX/0dVI;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/04UX;
+
+.field public static final A01:LX/04UV;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 4
+
+    new-instance v3, LX/04UV;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    sput-object v3, LX/0mKO;->A01:LX/04UV;
+
+    new-instance v2, LX/0CkR;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    const-string v1, "Fido.FIDO2_API"
+
+    new-instance v0, LX/04UX;
+
+    invoke-direct {v0, v2, v3, v1}, LX/04UX;-><init>(LX/0dVE;LX/04UV;Ljava/lang/String;)V
+
+    sput-object v0, LX/0mKO;->A00:LX/04UX;
+
+    return-void
+.end method

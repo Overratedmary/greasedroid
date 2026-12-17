@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="design_layout_snackbar" format="string">L|1621C|210|5B2F</item>
+    <item type="layout" name="mtrl_layout_snackbar" format="string">L|1642C|1EC|3B91</item>
+</resources>

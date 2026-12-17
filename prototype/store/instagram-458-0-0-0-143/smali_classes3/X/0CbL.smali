@@ -1,0 +1,47 @@
+.class public final LX/0CbL;
+.super LX/0Kas;
+.source ""
+
+# interfaces
+.implements LX/0Llc;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AfY(Ljava/nio/ByteBuffer;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, p2, v0}, LX/0Jkp;->A07(Ljava/nio/ByteBuffer;II)[F
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iput-object v0, p0, LX/0Kas;->A01:[F
+
+    array-length v0, v0
+
+    iput v0, p0, LX/0Kas;->A00:I
+
+    return-void
+
+    :cond_0
+    const-string/jumbo v0, "values cannot be null"
+
+    invoke-static {v0}, LX/000H;->A0R(Ljava/lang/String;)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+.end method

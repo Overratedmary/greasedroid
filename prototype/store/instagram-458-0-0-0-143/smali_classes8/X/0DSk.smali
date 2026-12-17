@@ -1,0 +1,60 @@
+.class public final LX/0DSk;
+.super LX/0VYs;
+.source ""
+
+
+# instance fields
+.field public A00:LX/04Ic;
+
+.field public A01:Lcom/instagram/common/session/UserSession;
+
+
+# virtual methods
+.method public final Gat(LX/0FuU;)V
+    .locals 5
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0}, LX/019I;->A0b(Ljava/lang/Object;I)V
+
+    iget v1, p1, LX/0FuU;->A01:I
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_0
+
+    const/16 v0, 0x4f7
+
+    :goto_0
+    invoke-static {v0}, LX/0000;->A00(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    iget-object v3, p0, LX/0DSk;->A01:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {v3}, LX/03wU;->A00(LX/07Dc;)LX/03wU;
+
+    move-result-object v2
+
+    iget-object v1, p0, LX/0DSk;->A00:LX/04Ic;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v2, v1, v0, v3, v4}, LX/03wU;->A0C(LX/04Ic;LX/09QR;Lcom/instagram/common/session/UserSession;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    const/16 v0, 0x991
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v0, 0x990
+
+    goto :goto_0
+.end method

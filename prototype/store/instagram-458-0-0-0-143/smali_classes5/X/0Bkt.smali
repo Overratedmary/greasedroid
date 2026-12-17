@@ -1,0 +1,120 @@
+.class public final synthetic LX/0Bkt;
+.super LX/019C;
+.source ""
+
+# interfaces
+.implements LX/01yi;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 7
+    .annotation build Ldalvik/annotation/optimization/NeverInline;
+    .end annotation
+
+    const-class v3, LX/1ALk;
+
+    const-string v5, "onClipsAdCtaClick(Lcom/instagram/clips/model/ClipsItem;Lcom/instagram/clips/viewer/ui/state/ClipsItemState;FFLjava/lang/String;Linstagram/features/clips/analytics/ClipsAdsCtaTransitionStateLogger;Lcom/instagram/urlsource/UrlSource;Ljava/lang/String;ZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/instagram/model/mediatype/AdDirectResponseLinkType;Lcom/instagram/api/schemas/AdLink;Ljava/lang/String;Linstagram/features/clips/viewer/ads/intf/PlayableDualCtaSurface;Ljava/lang/String;Lkotlin/jvm/functions/Function0;)V"
+
+    const/4 v6, 0x0
+
+    const/16 v1, 0xa
+
+    const-string v4, "onClipsAdCtaClick"
+
+    move-object v0, p0
+
+    move-object v2, p1
+
+    invoke-direct/range {v0 .. v6}, LX/019C;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic EGm(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 20
+
+    move-object/from16 v2, p1
+
+    move-object/from16 v3, p2
+
+    move-object/from16 v8, p5
+
+    move-object/from16 v6, p6
+
+    move-object/from16 v5, p7
+
+    move-object/from16 v9, p8
+
+    check-cast v2, LX/04Ic;
+
+    check-cast v3, LX/09QR;
+
+    check-cast p3, Ljava/lang/Number;
+
+    invoke-virtual/range {p3 .. p3}, Ljava/lang/Number;->floatValue()F
+
+    move-result v16
+
+    check-cast p4, Ljava/lang/Number;
+
+    invoke-virtual/range {p4 .. p4}, Ljava/lang/Number;->floatValue()F
+
+    move-result v17
+
+    check-cast v8, Ljava/lang/String;
+
+    check-cast v6, LX/0SAG;
+
+    check-cast v5, LX/03pj;
+
+    check-cast v9, Ljava/lang/String;
+
+    check-cast p9, Ljava/lang/Boolean;
+
+    invoke-virtual/range {p9 .. p9}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v18
+
+    check-cast p10, Ljava/lang/Boolean;
+
+    invoke-virtual/range {p10 .. p10}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v19
+
+    invoke-static {v2}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-static {v3}, LX/019I;->A0Y(Ljava/lang/Object;)V
+
+    move-object/from16 v0, p0
+
+    iget-object v0, v0, LX/019C;->A03:Ljava/lang/Object;
+
+    check-cast v0, LX/1ALk;
+
+    const/4 v1, 0x0
+
+    move-object v4, v1
+
+    move-object v7, v1
+
+    move-object v10, v1
+
+    move-object v11, v1
+
+    move-object v12, v1
+
+    move-object v13, v1
+
+    move-object v14, v1
+
+    move-object v15, v1
+
+    invoke-interface/range {v0 .. v19}, LX/1ALk;->FFL(Lcom/instagram/api/schemas/AdLink;LX/04Ic;LX/09QR;LX/01vX;LX/03pj;LX/0SAG;LX/0UBw;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;FFZZ)V
+
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v0
+.end method

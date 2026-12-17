@@ -1,0 +1,35 @@
+.class public abstract LX/0ryK;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Ljava/lang/Integer;)F
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_0
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    return v0
+
+    :cond_0
+    const v0, 0x3fe38e39
+
+    return v0
+
+    :cond_1
+    const v0, 0x3faaaaab
+
+    return v0
+.end method

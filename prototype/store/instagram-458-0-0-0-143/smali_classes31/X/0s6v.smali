@@ -1,0 +1,31 @@
+.class public final LX/0s6v;
+.super LX/0vIJ;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/0s6v;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0s6v;
+
+    invoke-direct {v0}, LX/0s6v;-><init>()V
+
+    sput-object v0, LX/0s6v;->A00:LX/0s6v;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/16 v0, 0x3ec
+
+    invoke-direct {p0, v0}, LX/0vIJ;-><init>(I)V
+
+    return-void
+.end method

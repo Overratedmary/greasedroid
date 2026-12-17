@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="__external__gallery_delete_confirm_dialog_message_items">
+        <item quantity="one">Vil du slette %1$d element?</item>
+        <item quantity="other">Vil du slette %1$d elementer?</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_failed_items">
+        <item quantity="one">%1$d element kunne ikke slettes.</item>
+        <item quantity="other">%1$d elementer kunne ikke slettes.</item>
+    </plurals>
+    <plurals name="__external__gallerykit_delete_limit">
+        <item quantity="one">Du kan slette %1$d billede eller video ad gangen.</item>
+        <item quantity="other">Du kan slette op til %1$d billeder og videoer ad gangen.</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit">
+        <item quantity="one">Du kan dele op til %1$d billede eller video ad gangen.</item>
+        <item quantity="other">Du kan dele op til %1$d billeder og videoer ad gangen.</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_post">
+        <item quantity="one">Du kan dele op til %1$d billede eller video i ét opslag.</item>
+        <item quantity="other">Du kan dele op til %1$d billeder og videoer i ét opslag.</item>
+    </plurals>
+    <plurals name="__external__gallerykit_share_limit_stories">
+        <item quantity="one">Du kan dele op til %1$d billede eller video i din story.</item>
+        <item quantity="other">Du kan dele op til %1$d billeder og videoer i din story.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">For %1$d d. siden</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d t. siden</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d min. siden</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d browseropgave</item>
+        <item quantity="other">%1$d browseropgaver</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Udløber om %1$d time</item>
+        <item quantity="other">Udløber om %1$d timer</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Udløber om %1$d minut</item>
+        <item quantity="other">Udløber om %1$d minutter</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">En opgave kræver gennemgang</item>
+        <item quantity="other">%1$d opgaver skal gennemgås</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_bags_included">
+        <item quantity="other">%1$d inkluderet</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d passager</item>
+        <item quantity="other">%1$d passagerer</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d opgave kræver gennemgang</item>
+        <item quantity="other">%1$d opgaver skal gennemgås</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d vare</item>
+        <item quantity="other">%1$d varer</item>
+    </plurals>
+    <plurals name="hatch_card_pdp_rating_summary">
+        <item quantity="one">%1$s · %2$d anmeldelse</item>
+        <item quantity="other">%1$s · %2$d anmeldelser</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d integration</item>
+        <item quantity="other">%1$d integrationer</item>
+    </plurals>
+    <plurals name="hatch_connector_selected_accounts_count">
+        <item quantity="one">%1$d konto</item>
+        <item quantity="other">%1$d konti</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_bags_included">
+        <item quantity="other">%1$d inkluderet</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="other">Billetmuligheder: %1$d rejsende</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">%1$d håndbagage</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d indtjekket taske</item>
+        <item quantity="other">%1$d indtjekkede tasker</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">%1$d luftfartsselskab</item>
+        <item quantity="other">%1$d luftfartsselskaber</item>
+    </plurals>
+    <plurals name="hatch_flight_results_travelers">
+        <item quantity="other">%1$d rejsende</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d stop</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d stop</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="one">Vælg %1$d billede</item>
+        <item quantity="other">Vælg %1$d billeder</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Valgmulighed %1$s</item>
+        <item quantity="other">Muligheder %1$s</item>
+    </plurals>
+    <plurals name="hatch_media_grid_more_images">
+        <item quantity="one">%1$d billede mere</item>
+        <item quantity="other">%1$d billeder mere</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Gratis returnering i %1$d dag</item>
+        <item quantity="other">Gratis returnering i %1$d dage</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_window">
+        <item quantity="other">Gratis %1$d-dages returnering</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d dages returret</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">Midlertidigt kort udløber om %1$d time</item>
+        <item quantity="other">Midlertidigt kort udløber om %1$d timer</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d element</item>
+        <item quantity="other">%1$d elementer</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="one">%1$d bil</item>
+        <item quantity="other">%1$d biler</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">%1$d stor taske</item>
+        <item quantity="other">%1$d store tasker</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="other">%1$s km inkluderet</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="other">%1$s mil inkluderet</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="one">%1$d sæde</item>
+        <item quantity="other">%1$d sæder</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">Se %1$d bil</item>
+        <item quantity="other">Se alle %1$d biler</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">%1$d lille taske</item>
+        <item quantity="other">%1$d små tasker</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_more_items">
+        <item quantity="other">+%1$d mere</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_card_summary">
+        <item quantity="one">%1$s · %2$d vare</item>
+        <item quantity="other">%1$s · %2$d varer</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d vare</item>
+        <item quantity="other">%1$d varer</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_optional_up_to">
+        <item quantity="other">Valgfrit · op til %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_at_least">
+        <item quantity="other">Påkrævet · vælg mindst %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_exactly">
+        <item quantity="other">Påkrævet · vælg %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_pdp_option_hint_required_range">
+        <item quantity="other">Påkrævet · vælg %1$d til %2$d</item>
+    </plurals>
+    <plurals name="hatch_video_grid_more_videos">
+        <item quantity="one">%1$d video mere</item>
+        <item quantity="other">%1$d videoer mere</item>
+    </plurals>
+    <plurals name="hatch_workspace_folder_items">
+        <item quantity="one">%1$d element</item>
+        <item quantity="other">%1$d elementer</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Følg alle (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Følg (%1$d)</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">Hver %1$d. time</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">Hvert %1$d. minut</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">Hvert %1$d. sekund</item>
+    </plurals>
+</resources>

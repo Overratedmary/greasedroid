@@ -1,0 +1,35 @@
+.class public abstract synthetic LX/0kFt;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final synthetic A00:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    invoke-static {}, Ljava/net/Proxy$Type;->values()[Ljava/net/Proxy$Type;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-array v2, v0, [I
+
+    sget-object v0, Ljava/net/Proxy$Type;->DIRECT:Ljava/net/Proxy$Type;
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v0, 0x1
+
+    aput v0, v2, v1
+
+    sput-object v2, LX/0kFt;->A00:[I
+
+    return-void
+.end method

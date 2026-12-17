@@ -1,0 +1,1904 @@
+.class public final LX/031u;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Pu2;
+
+
+# instance fields
+.field public A00:Landroid/content/Context;
+
+.field public A01:Landroid/media/MediaFormat;
+
+.field public A02:LX/0Cpv;
+
+.field public A03:LX/0PxH;
+
+.field public A04:LX/0DTp;
+
+.field public A05:LX/0kFM;
+
+.field public A06:LX/031n;
+
+.field public A07:LX/0DS1;
+
+.field public A08:LX/0PyY;
+
+.field public A09:Ljava/util/concurrent/ExecutorService;
+
+.field public A0A:LX/0VUU;
+
+.field public volatile A0B:LX/0MD7;
+
+.field public volatile A0C:LX/0Pu5;
+
+.field public volatile A0D:Z
+
+.field public volatile A0E:Z
+
+.field public volatile A0F:Z
+
+.field public volatile A0G:Ljava/util/concurrent/Future;
+
+
+# direct methods
+.method public static final A00(LX/031u;)V
+    .locals 3
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX/0Pu5;->getOutputFormat()Landroid/media/MediaFormat;
+
+    move-result-object v2
+
+    iget-object v1, p0, LX/031u;->A06:LX/031n;
+
+    iput-object v2, v1, LX/031n;->A08:Landroid/media/MediaFormat;
+
+    invoke-interface {v0}, LX/0Pu5;->Cmh()I
+
+    move-result v0
+
+    iput v0, v1, LX/031n;->A00:I
+
+    iget-object v1, p0, LX/031u;->A04:LX/0DTp;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, v1, LX/0DTp;->A0l:Z
+
+    iput-object v2, v1, LX/0DTp;->A0T:Landroid/media/MediaFormat;
+
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A01()V
+    .locals 2
+
+    iget-boolean v0, p0, LX/031u;->A0E:Z
+
+    if-nez v0, :cond_0
+
+    iget-boolean v0, p0, LX/031u;->A0F:Z
+
+    if-nez v0, :cond_0
+
+    iget-object v1, p0, LX/031u;->A04:LX/0DTp;
+
+    iget-object v0, p0, LX/031u;->A05:LX/0kFM;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, LX/0kFM;->A03:Ljava/util/Map;
+
+    :goto_0
+    iput-object v0, v1, LX/0DTp;->A0f:Ljava/util/Map;
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const/4 v0, 0x0
+
+    goto :goto_0
+.end method
+
+.method public final AAu(Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaEffect;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2, p3, p4}, LX/0Pu5;->AAu(Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaEffect;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final AW5()V
+    .locals 39
+
+    const-string v27, "Required value was null."
+
+    move-object/from16 v4, p0
+
+    iget-object v0, v4, LX/031u;->A08:LX/0PyY;
+
+    invoke-interface {v0}, LX/0PyY;->AcC()LX/0Pu5;
+
+    move-result-object v26
+
+    move-object/from16 v0, v26
+
+    iput-object v0, v4, LX/031u;->A0C:LX/0Pu5;
+
+    const/16 v30, 0x0
+
+    iget-object v0, v4, LX/031u;->A0B:LX/0MD7;
+
+    if-eqz v0, :cond_0
+
+    iget-object v2, v0, LX/0MD7;->A01:LX/0jFJ;
+
+    iget-object v1, v0, LX/0MD7;->A00:Landroid/os/Handler;
+
+    move-object/from16 v0, v26
+
+    invoke-interface {v0, v1, v2}, LX/0Pu5;->HAC(Landroid/os/Handler;LX/0jFJ;)V
+
+    :cond_0
+    iget-object v3, v4, LX/031u;->A07:LX/0DS1;
+
+    iget-boolean v1, v3, LX/0DS1;->A0B:Z
+
+    move-object/from16 v0, v26
+
+    invoke-interface {v0, v1}, LX/0Pu5;->HcK(Z)V
+
+    invoke-static {v3}, LX/0DeY;->A0A(LX/0DS1;)Z
+
+    move-result v1
+
+    const/16 v25, 0x1
+
+    iget-object v0, v3, LX/0DS1;->A0M:LX/0DGi;
+
+    move-object/from16 v38, v0
+
+    iget-object v0, v0, LX/0DGi;->A03:LX/0M7x;
+
+    move-object/from16 v37, v0
+
+    if-nez v1, :cond_2c
+
+    invoke-virtual/range {v37 .. v37}, LX/0M7x;->A06()I
+
+    move-result v0
+
+    int-to-double v5, v0
+
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
+
+    invoke-static {v0, v1, v5, v6}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v1
+
+    double-to-int v0, v1
+
+    move/from16 v24, v0
+
+    move/from16 v23, v0
+
+    :cond_1
+    :goto_0
+    add-int/lit8 v23, v23, -0x1
+
+    if-ltz v23, :cond_2d
+
+    add-int/lit8 v0, v24, -0x1
+
+    sub-int v0, v0, v23
+
+    sput v0, LX/0Dj5;->A01:I
+
+    :try_start_0
+    iget-object v1, v4, LX/031u;->A04:LX/0DTp;
+
+    iget-wide v7, v1, LX/0DTp;->A0M:J
+
+    const-wide/16 v5, 0x1
+
+    add-long/2addr v7, v5
+
+    iput-wide v7, v1, LX/0DTp;->A0M:J
+
+    iget-object v2, v3, LX/0DS1;->A0I:LX/0DR1;
+
+    if-eqz v2, :cond_29
+
+    iget-boolean v5, v3, LX/0DS1;->A05:Z
+
+    if-eqz v5, :cond_2
+
+    iget-object v8, v2, LX/0DR1;->A0L:LX/0De3;
+
+    if-eqz v8, :cond_2
+
+    iget-boolean v0, v8, LX/0De3;->A07:Z
+
+    if-eqz v0, :cond_2
+
+    const/4 v11, 0x0
+
+    filled-new-array {v8}, [Ljava/lang/Object;
+
+    move-result-object v7
+
+    const-string v6, "VideoEncodeMuxerWrapper"
+
+    const-string v0, "B-frames disabled; dropping them from %s"
+
+    invoke-static {v6, v0, v7}, LX/01oo;->A0I(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget v9, v8, LX/0De3;->A04:I
+
+    iget v10, v8, LX/0De3;->A03:I
+
+    iget-object v7, v8, LX/0De3;->A05:LX/0Ddf;
+
+    iget-boolean v12, v8, LX/0De3;->A02:Z
+
+    iget-object v8, v8, LX/0De3;->A06:Ljava/lang/String;
+
+    new-instance v6, LX/0De3;
+
+    invoke-direct/range {v6 .. v12}, LX/0De3;-><init>(LX/0Ddf;Ljava/lang/String;IIZZ)V
+
+    iput-object v6, v2, LX/0DR1;->A0L:LX/0De3;
+
+    :cond_2
+    iget-object v0, v2, LX/0DR1;->A0L:LX/0De3;
+
+    if-nez v0, :cond_25
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    :try_start_1
+    iget-object v0, v3, LX/0DS1;->A0L:LX/0DS0;
+
+    move-object/from16 v36, v0
+
+    iget-boolean v10, v2, LX/0DR1;->A0U:Z
+
+    iget-object v7, v2, LX/0DR1;->A0K:LX/0Ddf;
+
+    iget-object v8, v4, LX/031u;->A07:LX/0DS1;
+
+    iget-object v0, v8, LX/0DS1;->A0M:LX/0DGi;
+
+    iget-object v9, v0, LX/0DGi;->A03:LX/0M7x;
+
+    iget-object v6, v8, LX/0DS1;->A0K:Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaComposition;
+
+    iget-object v0, v4, LX/031u;->A02:LX/0Cpv;
+
+    move-object/from16 v35, v0
+
+    iget-object v5, v8, LX/0DS1;->A01:LX/0Ddi;
+
+    iget-boolean v1, v8, LX/0DS1;->A08:Z
+
+    iget-boolean v0, v8, LX/0DS1;->A09:Z
+
+    move-object v11, v7
+
+    move-object/from16 v12, v35
+
+    move-object v13, v6
+
+    move-object v14, v5
+
+    move-object v15, v9
+
+    move/from16 v16, v10
+
+    move/from16 v17, v1
+
+    move/from16 v18, v0
+
+    invoke-static/range {v11 .. v18}, LX/0Ddg;->A01(LX/0Ddf;LX/0Cpv;Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaComposition;LX/0Ddi;LX/0M7x;ZZZ)Ljava/util/ArrayList;
+
+    move-result-object v7
+
+    iget v10, v2, LX/0DR1;->A0C:I
+
+    iget v11, v2, LX/0DR1;->A0A:I
+
+    invoke-virtual {v9}, LX/0M7x;->A1h()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v7}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    const/4 v5, 0x0
+
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0De3;
+
+    iget-object v0, v0, LX/0De3;->A05:LX/0Ddf;
+
+    sget-object v6, LX/0Ddf;->A04:LX/0Ddf;
+
+    if-ne v0, v6, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_1
+
+    :goto_2
+    if-ltz v5, :cond_9
+
+    if-lez v10, :cond_9
+
+    if-lez v11, :cond_9
+
+    add-int/lit8 v0, v10, 0xf
+
+    div-int/lit8 v10, v0, 0x10
+
+    add-int/lit8 v0, v11, 0xf
+
+    div-int/lit8 v0, v0, 0x10
+
+    mul-int/2addr v10, v0
+
+    const/16 v0, 0x654
+
+    if-gt v10, v0, :cond_4
+
+    const/16 v1, 0x100
+
+    goto :goto_3
+
+    :cond_4
+    const/16 v0, 0xe10
+
+    if-gt v10, v0, :cond_5
+
+    const/16 v1, 0x200
+
+    goto :goto_3
+
+    :cond_5
+    const/16 v0, 0x1400
+
+    const/16 v1, 0x400
+
+    if-le v10, v0, :cond_8
+
+    const/16 v1, 0x2000
+
+    if-gt v10, v1, :cond_6
+
+    const/16 v1, 0x800
+
+    goto :goto_3
+
+    :cond_6
+    const/16 v0, 0x2200
+
+    if-le v10, v0, :cond_8
+
+    const/16 v0, 0x5640
+
+    if-gt v10, v0, :cond_7
+
+    const/16 v1, 0x4000
+
+    goto :goto_3
+
+    :cond_7
+    const v0, 0x9000
+
+    const/high16 v1, 0x10000
+
+    if-gt v10, v0, :cond_8
+
+    const v1, 0x8000
+
+    :cond_8
+    :goto_3
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v32
+
+    const/16 v33, 0x0
+
+    new-instance v1, LX/0De3;
+
+    move-object/from16 v28, v1
+
+    move-object/from16 v29, v6
+
+    move/from16 v31, v25
+
+    move/from16 v34, v33
+
+    invoke-direct/range {v28 .. v34}, LX/0De3;-><init>(LX/0Ddf;Ljava/lang/String;IIZZ)V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0, v7}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    move-object v7, v0
+
+    invoke-virtual {v0, v5, v1}, Ljava/util/AbstractList;->add(ILjava/lang/Object;)V
+
+    :cond_9
+    iget-object v0, v4, LX/031u;->A0A:LX/0VUU;
+
+    invoke-interface {v0}, LX/0VUU;->getValue()Ljava/lang/Object;
+
+    move-result-object v15
+
+    check-cast v15, Ljava/lang/String;
+
+    const/16 v16, 0x0
+
+    if-nez v15, :cond_a
+
+    move-object/from16 v1, v30
+
+    goto/16 :goto_11
+
+    :cond_a
+    iget-boolean v0, v8, LX/0DS1;->A05:Z
+
+    if-eqz v0, :cond_b
+
+    sget-object v0, LX/0008;->A15:Ljava/lang/Integer;
+
+    new-instance v1, LX/0LUO;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v7, v1, LX/0LUO;->A01:Ljava/util/List;
+
+    iput-object v0, v1, LX/0LUO;->A00:Ljava/lang/Integer;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    goto/16 :goto_10
+
+    :cond_b
+    :try_start_2
+    iget v6, v2, LX/0DR1;->A0C:I
+
+    iget v1, v2, LX/0DR1;->A0A:I
+
+    iget v10, v2, LX/0DR1;->A02:I
+
+    instance-of v0, v7, Ljava/util/Collection;
+
+    if-eqz v0, :cond_d
+
+    invoke-interface {v7}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    :cond_c
+    sget-object v0, LX/0008;->A0j:Ljava/lang/Integer;
+
+    :goto_4
+    new-instance v1, LX/0LUO;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v7, v1, LX/0LUO;->A01:Ljava/util/List;
+
+    iput-object v0, v1, LX/0LUO;->A00:Ljava/lang/Integer;
+
+    goto/16 :goto_e
+
+    :cond_d
+    invoke-virtual {v7}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :cond_e
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0De3;
+
+    invoke-static {v0}, LX/0Ddg;->A04(LX/0De3;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    if-lez v6, :cond_1f
+
+    if-lez v1, :cond_1f
+
+    if-lez v10, :cond_1f
+
+    int-to-long v5, v6
+
+    int-to-long v0, v1
+
+    mul-long/2addr v5, v0
+
+    int-to-long v0, v10
+
+    const-wide v11, 0x7fffffffffffffffL
+
+    div-long/2addr v11, v0
+
+    cmp-long v10, v5, v11
+
+    if-gtz v10, :cond_1f
+
+    mul-long/2addr v5, v0
+
+    invoke-virtual {v9}, LX/0M7x;->A2i()Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-static {v12}, LX/019I;->A0X(Ljava/lang/Object;)V
+
+    invoke-virtual {v12}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_f
+
+    const-string v0, "[]"
+
+    invoke-virtual {v12, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_f
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    :try_start_3
+    new-instance v22, Lorg/json/JSONArray;
+
+    move-object/from16 v0, v22
+
+    invoke-direct {v0, v12}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
+    :try_end_3
+    .catch Lorg/json/JSONException; {:try_start_3 .. :try_end_3} :catch_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    :try_start_4
+    new-instance v11, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v11}, Ljava/util/LinkedHashMap;-><init>()V
+
+    invoke-virtual/range {v22 .. v22}, Lorg/json/JSONArray;->length()I
+
+    move-result v21
+
+    const/4 v10, 0x0
+
+    goto/16 :goto_b
+
+    :goto_5
+    move-object/from16 v0, v22
+
+    invoke-virtual {v0, v10}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+
+    move-result-object v14
+
+    const-string v9, "entry "
+
+    if-nez v14, :cond_10
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, " is not a JSON object"
+
+    :goto_6
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v12, v0}, LX/032R;->A02(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_f
+    sget-object v11, LX/02jc;->A00:LX/02jc;
+
+    goto/16 :goto_c
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :cond_10
+    :try_start_5
+    const-string v0, "selectChipset"
+
+    invoke-virtual {v14, v0}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, Lorg/json/JSONArray;
+
+    if-eqz v0, :cond_1a
+
+    check-cast v1, Lorg/json/JSONArray;
+
+    if-eqz v1, :cond_1a
+    :try_end_5
+    .catch Lorg/json/JSONException; {:try_start_5 .. :try_end_5} :catch_2
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    :try_start_6
+    invoke-static {v1}, LX/032R;->A01(Lorg/json/JSONArray;)Ljava/util/ArrayList;
+
+    move-result-object v17
+
+    if-eqz v17, :cond_1a
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
+    :try_start_7
+    const-string v0, "selectCodec"
+
+    invoke-virtual {v14, v0}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v13
+
+    instance-of v0, v13, Ljava/lang/String;
+
+    if-eqz v0, :cond_19
+
+    check-cast v13, Ljava/lang/String;
+
+    if-eqz v13, :cond_19
+
+    invoke-virtual {v13}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/16 v0, 0x80
+
+    if-gt v1, v0, :cond_19
+    :try_end_7
+    .catch Lorg/json/JSONException; {:try_start_7 .. :try_end_7} :catch_1
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
+    :try_start_8
+    new-instance v18, LX/019u;
+
+    move-object/from16 v0, v18
+
+    invoke-direct {v0, v13}, LX/019u;-><init>(Ljava/lang/String;)V
+    :try_end_8
+    .catch Ljava/util/regex/PatternSyntaxException; {:try_start_8 .. :try_end_8} :catch_1
+    .catch Lorg/json/JSONException; {:try_start_8 .. :try_end_8} :catch_1
+    .catchall {:try_start_8 .. :try_end_8} :catchall_1
+
+    :try_start_9
+    move-object/from16 v0, v17
+
+    instance-of v0, v0, Ljava/util/Collection;
+
+    if-eqz v0, :cond_11
+
+    invoke-interface/range {v17 .. v17}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    goto/16 :goto_a
+
+    :cond_11
+    invoke-virtual/range {v17 .. v17}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_12
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_18
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/019u;
+
+    invoke-virtual {v0, v15}, LX/019u;->A09(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    sget-object v0, LX/032R;->A00:Ljava/util/List;
+
+    new-instance v20, Ljava/util/ArrayList;
+
+    invoke-direct/range {v20 .. v20}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v17
+
+    :cond_13
+    :goto_7
+    invoke-interface/range {v17 .. v17}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_14
+
+    invoke-interface/range {v17 .. v17}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v0, v1
+
+    check-cast v0, LX/0Ddf;
+
+    iget-object v13, v0, LX/0Ddf;->A00:Ljava/lang/String;
+
+    move-object/from16 v0, v18
+
+    invoke-virtual {v0, v13}, LX/019u;->A09(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    move-object/from16 v0, v20
+
+    invoke-virtual {v0, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_7
+
+    :cond_14
+    invoke-interface/range {v20 .. v20}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_18
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_1
+
+    :try_start_a
+    const-string v0, "useTemporal"
+
+    invoke-virtual {v14, v0}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_17
+
+    check-cast v1, Ljava/lang/Boolean;
+
+    if-eqz v1, :cond_17
+
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v19
+
+    const-string v0, "useMaxBFrames"
+
+    invoke-virtual {v14, v0}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, Ljava/lang/Integer;
+
+    if-eqz v0, :cond_17
+
+    check-cast v1, Ljava/lang/Integer;
+
+    if-eqz v1, :cond_17
+
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+
+    move-result v13
+
+    const-string v0, "useBFrameResolutionCutoff"
+
+    invoke-virtual {v14, v0}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, Ljava/lang/Integer;
+
+    if-eqz v0, :cond_15
+
+    check-cast v1, Ljava/lang/Number;
+
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    int-to-long v0, v0
+
+    goto :goto_8
+
+    :cond_15
+    instance-of v0, v1, Ljava/lang/Long;
+
+    if-eqz v0, :cond_17
+
+    check-cast v1, Ljava/lang/Number;
+
+    invoke-virtual {v1}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    :goto_8
+    if-lez v13, :cond_17
+
+    const-wide/16 v17, 0x0
+
+    cmp-long v14, v0, v17
+
+    if-lez v14, :cond_17
+    :try_end_a
+    .catch Lorg/json/JSONException; {:try_start_a .. :try_end_a} :catch_0
+    .catchall {:try_start_a .. :try_end_a} :catchall_1
+
+    :try_start_b
+    const/4 v9, 0x0
+
+    sput v9, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    cmp-long v9, v5, v0
+
+    if-gez v9, :cond_18
+
+    invoke-interface/range {v20 .. v20}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v14
+
+    :cond_16
+    :goto_9
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_18
+
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v9
+
+    invoke-virtual {v11, v9}, Ljava/util/AbstractMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_16
+
+    new-instance v1, LX/0LU6;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput v13, v1, LX/0LU6;->A00:I
+
+    move/from16 v0, v19
+
+    iput-boolean v0, v1, LX/0LU6;->A01:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-virtual {v11, v9, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_9
+
+    :catch_0
+    :cond_17
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, " is invalid"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v12, v0}, LX/032R;->A02(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_18
+    :goto_a
+    add-int/lit8 v10, v10, 0x1
+
+    :goto_b
+    move/from16 v0, v21
+
+    if-ge v10, v0, :cond_1b
+
+    goto/16 :goto_5
+
+    :catch_1
+    :cond_19
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, " has an invalid selectCodec regex"
+
+    goto/16 :goto_6
+
+    :catch_2
+    :cond_1a
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, " has an invalid selectChipset regex array"
+
+    goto/16 :goto_6
+
+    :catch_3
+    const-string v0, "malformed JSON document"
+
+    invoke-static {v12, v0}, LX/032R;->A02(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object v11, LX/02jc;->A00:LX/02jc;
+
+    :cond_1b
+    :goto_c
+    invoke-interface {v11}, Ljava/util/Map;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1e
+
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v7}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v14
+
+    :goto_d
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1d
+
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, LX/0De3;
+
+    invoke-static {v9}, LX/0Ddg;->A04(LX/0De3;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1c
+
+    iget-object v13, v9, LX/0De3;->A05:LX/0Ddf;
+
+    invoke-interface {v11, v13}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, LX/0LU6;
+
+    if-eqz v12, :cond_1c
+
+    iget v10, v9, LX/0De3;->A04:I
+
+    iget v6, v9, LX/0De3;->A03:I
+
+    iget-boolean v0, v9, LX/0De3;->A02:Z
+
+    new-instance v1, LX/0De3;
+
+    move-object/from16 v28, v1
+
+    move-object/from16 v29, v13
+
+    move/from16 v31, v10
+
+    move/from16 v32, v6
+
+    move/from16 v33, v25
+
+    move/from16 v34, v0
+
+    invoke-direct/range {v28 .. v34}, LX/0De3;-><init>(LX/0Ddf;Ljava/lang/String;IIZZ)V
+
+    iget v0, v12, LX/0LU6;->A00:I
+
+    iput v0, v1, LX/0De3;->A00:I
+
+    iget-boolean v0, v12, LX/0LU6;->A01:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, v1, LX/0De3;->A01:Ljava/lang/Boolean;
+
+    invoke-virtual {v5, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    :cond_1c
+    invoke-virtual {v5, v9}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_d
+
+    :cond_1d
+    invoke-virtual {v5}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v1
+
+    invoke-virtual {v7}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v0
+
+    if-le v1, v0, :cond_1e
+
+    sget-object v0, LX/0008;->A0C:Ljava/lang/Integer;
+
+    new-instance v1, LX/0LUO;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v5, v1, LX/0LUO;->A01:Ljava/util/List;
+
+    iput-object v0, v1, LX/0LUO;->A00:Ljava/lang/Integer;
+
+    goto :goto_f
+
+    :cond_1e
+    sget-object v0, LX/0008;->A0N:Ljava/lang/Integer;
+
+    goto/16 :goto_4
+
+    :cond_1f
+    sget-object v0, LX/0008;->A0Y:Ljava/lang/Integer;
+
+    goto/16 :goto_4
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_1
+
+    :goto_e
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    goto :goto_10
+
+    :goto_f
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    :goto_10
+    :try_start_c
+    iget-object v7, v1, LX/0LUO;->A01:Ljava/util/List;
+
+    :goto_11
+    iget-object v5, v4, LX/031u;->A04:LX/0DTp;
+
+    if-eqz v1, :cond_20
+
+    iget-object v0, v1, LX/0LUO;->A00:Ljava/lang/Integer;
+
+    invoke-static {v0}, LX/0MJ5;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v16
+
+    :cond_20
+    move-object/from16 v0, v16
+
+    iput-object v0, v5, LX/0DTp;->A0V:Ljava/lang/String;
+
+    invoke-interface {v7}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v13
+
+    const/4 v6, 0x0
+
+    :goto_12
+    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    add-int/lit8 v12, v6, 0x1
+
+    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0De3;
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_1
+
+    :try_start_d
+    iput-object v11, v2, LX/0DR1;->A0L:LX/0De3;
+
+    iget-boolean v1, v11, LX/0De3;->A02:Z
+
+    const/4 v0, 0x3
+
+    if-eqz v1, :cond_21
+
+    const/4 v0, 0x7
+
+    :cond_21
+    iput v0, v2, LX/0DR1;->A09:I
+
+    iget-object v9, v4, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v9, :cond_22
+
+    iget-object v1, v4, LX/031u;->A00:Landroid/content/Context;
+
+    iget-object v0, v8, LX/0DS1;->A0M:LX/0DGi;
+
+    move-object v14, v9
+
+    move-object v15, v1
+
+    move-object/from16 v16, v35
+
+    move-object/from16 v17, v2
+
+    move-object/from16 v18, v36
+
+    move-object/from16 v19, v0
+
+    invoke-interface/range {v14 .. v19}, LX/0Pu5;->Gm5(Landroid/content/Context;LX/0Cpv;LX/0DR1;LX/0DS0;LX/0DGi;)V
+
+    iget-boolean v0, v11, LX/0De3;->A07:Z
+
+    if-eqz v0, :cond_28
+
+    sget-object v0, LX/0008;->A00:Ljava/lang/Integer;
+
+    invoke-static {v0}, LX/0MJ5;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v5, LX/0DTp;->A0V:Ljava/lang/String;
+
+    goto :goto_15
+
+    :cond_22
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    move-object/from16 v0, v27
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_0
+
+    :catchall_0
+    move-exception v9
+
+    :try_start_e
+    filled-new-array {v11}, [Ljava/lang/Object;
+
+    move-result-object v10
+
+    const-string v1, "VideoEncodeMuxerWrapper"
+
+    const-string v0, "error preparing %s"
+
+    invoke-static {v1, v9, v0, v10}, LX/01oo;->A0N(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-boolean v0, v11, LX/0De3;->A07:Z
+
+    if-eqz v0, :cond_23
+
+    sget-object v0, LX/0008;->A01:Ljava/lang/Integer;
+
+    invoke-static {v0}, LX/0MJ5;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v5, LX/0DTp;->A0V:Ljava/lang/String;
+
+    :cond_23
+    invoke-interface {v7}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, -0x1
+
+    if-eq v6, v0, :cond_24
+
+    move v6, v12
+
+    goto :goto_12
+
+    :cond_24
+    throw v9
+
+    :cond_25
+    iget-object v7, v4, LX/031u;->A00:Landroid/content/Context;
+
+    iget-object v6, v3, LX/0DS1;->A0L:LX/0DS0;
+
+    iget-object v0, v4, LX/031u;->A02:LX/0Cpv;
+
+    move-object/from16 v8, v26
+
+    move-object v9, v7
+
+    move-object v10, v0
+
+    move-object v11, v2
+
+    move-object v12, v6
+
+    move-object/from16 v13, v38
+
+    invoke-interface/range {v8 .. v13}, LX/0Pu5;->Gm5(Landroid/content/Context;LX/0Cpv;LX/0DR1;LX/0DS0;LX/0DGi;)V
+
+    iget-object v0, v4, LX/031u;->A0A:LX/0VUU;
+
+    invoke-interface {v0}, LX/0VUU;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    if-eqz v0, :cond_28
+
+    if-eqz v5, :cond_26
+
+    goto :goto_13
+
+    :cond_26
+    iget-object v0, v1, LX/0DTp;->A0V:Ljava/lang/String;
+
+    if-nez v0, :cond_27
+
+    sget-object v0, LX/0008;->A0u:Ljava/lang/Integer;
+
+    invoke-static {v0}, LX/0MJ5;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_14
+
+    :goto_13
+    sget-object v0, LX/0008;->A15:Ljava/lang/Integer;
+
+    invoke-static {v0}, LX/0MJ5;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_27
+    :goto_14
+    iput-object v0, v1, LX/0DTp;->A0V:Ljava/lang/String;
+    :try_end_e
+    .catchall {:try_start_e .. :try_end_e} :catchall_1
+
+    :cond_28
+    :goto_15
+    :try_start_f
+    invoke-virtual/range {v37 .. v37}, LX/0M7x;->A3U()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2d
+
+    move/from16 v0, v25
+
+    iput-boolean v0, v4, LX/031u;->A0D:Z
+
+    goto :goto_17
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_2
+
+    :catchall_1
+    move-exception v1
+
+    goto :goto_16
+
+    :cond_29
+    :try_start_10
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    move-object/from16 v0, v27
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    :goto_16
+    throw v1
+    :try_end_10
+    .catchall {:try_start_10 .. :try_end_10} :catchall_2
+
+    :catchall_2
+    move-exception v2
+
+    if-lez v23, :cond_2b
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+
+    move-result-object v0
+
+    instance-of v0, v0, Landroid/media/MediaCodec$CodecException;
+
+    if-eqz v0, :cond_2b
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/media/MediaCodec$CodecException;
+
+    if-eqz v1, :cond_2a
+
+    invoke-virtual {v1}, Landroid/media/MediaCodec$CodecException;->isTransient()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {v1}, Landroid/media/MediaCodec$CodecException;->isRecoverable()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2b
+
+    goto/16 :goto_0
+
+    :cond_2a
+    new-instance v2, Ljava/lang/IllegalStateException;
+
+    move-object/from16 v0, v27
+
+    invoke-direct {v2, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    :cond_2b
+    throw v2
+
+    :cond_2c
+    invoke-virtual/range {v37 .. v37}, LX/0M7x;->A3U()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2d
+
+    move/from16 v0, v25
+
+    iput-boolean v0, v4, LX/031u;->A0D:Z
+
+    :cond_2d
+    :goto_17
+    iget-object v4, v4, LX/031u;->A04:LX/0DTp;
+
+    invoke-interface/range {v26 .. v26}, LX/0Pu5;->BoJ()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, v4, LX/0DTp;->A0Y:Ljava/lang/String;
+
+    iget-object v0, v3, LX/0DS1;->A0I:LX/0DR1;
+
+    if-eqz v0, :cond_2f
+
+    iget-object v2, v0, LX/0DR1;->A0L:LX/0De3;
+
+    if-eqz v2, :cond_2f
+
+    iget-object v0, v2, LX/0De3;->A05:LX/0Ddf;
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_30
+
+    const/4 v0, 0x3
+
+    if-eq v1, v0, :cond_30
+
+    :cond_2e
+    const-string v0, ""
+
+    :goto_18
+    iput-object v0, v4, LX/0DTp;->A0a:Ljava/lang/String;
+
+    :cond_2f
+    return-void
+
+    :cond_30
+    iget v1, v2, LX/0De3;->A04:I
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_32
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_31
+
+    const/16 v0, 0x8
+
+    if-ne v1, v0, :cond_2e
+
+    const-string v0, "high"
+
+    goto :goto_18
+
+    :cond_31
+    const-string v0, "main"
+
+    goto :goto_18
+
+    :cond_32
+    const-string v0, "baseline"
+
+    goto :goto_18
+.end method
+
+.method public final AiS(Ljava/lang/String;)V
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1}, LX/0Pu5;->AiS(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final AjC(J)V
+    .locals 3
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, p1, v1
+
+    if-ltz v0, :cond_0
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p1, p2}, LX/0Pu5;->AjC(J)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final Aka(Ljava/lang/String;J)V
+    .locals 3
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, p2, v1
+
+    if-ltz v0, :cond_0
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p1, p2, p3}, LX/0Pu5;->Aka(Ljava/lang/String;J)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final AmW(Ljava/lang/String;)V
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1}, LX/0Pu5;->AmW(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final EKd()Z
+    .locals 3
+
+    iget-object v2, p0, LX/031u;->A0G:Ljava/util/concurrent/Future;
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {v2}, Ljava/util/concurrent/Future;->isDone()Z
+
+    move-result v1
+
+    const/4 v0, 0x1
+
+    if-ne v1, v0, :cond_0
+
+    invoke-interface {v2}, Ljava/util/concurrent/Future;->get()Ljava/lang/Object;
+
+    invoke-virtual {p0}, LX/031u;->A01()V
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final Gvk(Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaEffect;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2, p3}, LX/0Pu5;->Gvo(Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaEffect;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final Gy3(J)V
+    .locals 3
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, p1, v1
+
+    if-ltz v0, :cond_0
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p1, p2}, LX/0Pu5;->Gy3(J)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final HkA()Z
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX/0Pu5;->Hk9()V
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final Hlc(LX/0Hne;I)V
+    .locals 7
+
+    iget-boolean v0, p0, LX/031u;->A0E:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/031u;->A07:LX/0DS1;
+
+    iget-object v0, v0, LX/0DS1;->A0M:LX/0DGi;
+
+    iget-object v0, v0, LX/0DGi;->A03:LX/0M7x;
+
+    invoke-virtual {v0}, LX/0M7x;->A2t()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    sget-object v3, LX/05nj;->A06:LX/05nj;
+
+    iget-object v2, p0, LX/031u;->A03:LX/0PxH;
+
+    iget-object v1, p0, LX/031u;->A07:LX/0DS1;
+
+    iget-object v0, p0, LX/031u;->A00:Landroid/content/Context;
+
+    invoke-static {v0, v2, v3, v1}, LX/0DhT;->A00(Landroid/content/Context;LX/0PxH;LX/05nj;LX/0DS1;)J
+
+    move-result-wide v4
+
+    iget-object v0, p0, LX/031u;->A09:Ljava/util/concurrent/ExecutorService;
+
+    const/4 v3, 0x1
+
+    new-instance v1, LX/0PCw;
+
+    move-object v6, p1
+
+    move v2, p2
+
+    invoke-direct/range {v1 .. v7}, LX/0PCw;-><init>(IIJLjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-interface {v0, v1}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/019I;->A0J(Ljava/lang/Object;)V
+
+    iput-object v0, p0, LX/031u;->A0G:Ljava/util/concurrent/Future;
+
+    return-void
+.end method
+
+.method public final I1Z()V
+    .locals 1
+
+    iget-object v0, p0, LX/031u;->A0G:Ljava/util/concurrent/Future;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Ljava/util/concurrent/Future;->get()Ljava/lang/Object;
+
+    :cond_0
+    invoke-virtual {p0}, LX/031u;->A01()V
+
+    return-void
+.end method
+
+.method public final cancel()V
+    .locals 3
+
+    const/4 v2, 0x1
+
+    iput-boolean v2, p0, LX/031u;->A0E:Z
+
+    iget-object v1, p0, LX/031u;->A0G:Ljava/util/concurrent/Future;
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, Ljava/util/concurrent/Future;->isDone()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, LX/031u;->A07:LX/0DS1;
+
+    iget-object v0, v0, LX/0DS1;->A0M:LX/0DGi;
+
+    iget-object v0, v0, LX/0DGi;->A03:LX/0M7x;
+
+    invoke-virtual {v0}, LX/0M7x;->A2t()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-interface {v1, v2}, Ljava/util/concurrent/Future;->cancel(Z)Z
+
+    :cond_0
+    :try_start_0
+    invoke-interface {v1}, Ljava/util/concurrent/Future;->get()Ljava/lang/Object;
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v0
+
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v1, "VideoEncodeMuxerWrapper"
+
+    const-string v0, "Exception while waiting for muxer future to complete before release"
+
+    invoke-static {v1, v0, v2}, LX/01lA;->A01(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_1
+    :goto_0
+    invoke-virtual {p0}, LX/031u;->release()V
+
+    return-void
+.end method
+
+.method public final flush()V
+    .locals 2
+
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX/0Pu5;->flush()V
+
+    return-void
+
+    :cond_0
+    const-string v1, "Required value was null."
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final release()V
+    .locals 2
+
+    new-instance v1, LX/0DdA;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, LX/031u;->A0F:Z
+
+    :try_start_0
+    iget-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX/0Pu5;->AtP()V
+
+    :cond_0
+    const/4 v0, 0x0
+
+    iput-object v0, p0, LX/031u;->A0C:LX/0Pu5;
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v0
+
+    invoke-static {v1, v0}, LX/0DdA;->A00(LX/0DdA;Ljava/lang/Throwable;)V
+
+    :goto_0
+    invoke-virtual {v1}, LX/0DdA;->A01()V
+
+    return-void
+.end method

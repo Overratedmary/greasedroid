@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$dநா. முன்பு</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$dம.நே. முன்பு</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$dநி. முன்பு</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d உலாவிப் பணி</item>
+        <item quantity="other">%1$d உலாவிப் பணிகள்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">%1$d மணிநேரத்தில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">%1$d நிமிடங்களில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">%1$d பணியைச் சரிபார்க்க வேண்டும்</item>
+        <item quantity="other">%1$d பணிகளைச் சரிபார்க்க வேண்டும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">%1$d பயணிகள்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d பணியைச் சரிபார்க்க வேண்டும்</item>
+        <item quantity="other">%1$d பணிகளைச் சரிபார்க்க வேண்டும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d பொருள்</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d கனெக்டர்</item>
+        <item quantity="other">%1$d கனெக்டர்கள்</item>
+    </plurals>
+    <plurals name="hatch_flight_detail_fare_options_travelers">
+        <item quantity="one">கட்டண விருப்பத்தேர்வுகள்: %1$d பயணி</item>
+        <item quantity="other">கட்டண விருப்பத்தேர்வுகள்: %1$d பயணிகள்</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d கையில் எடுத்துச் செல்லும் பைகள்</item>
+        <item quantity="other">கையில் எடுத்துச் செல்லும் %1$d பைகள்</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d செக்-இன் செய்யப்பட்ட பைகள்</item>
+        <item quantity="other">%1$d சரிபார்க்கப்பட்ட பைகள்</item>
+    </plurals>
+    <plurals name="hatch_flight_results_airline_count">
+        <item quantity="one">%1$d விமான நிறுவனம்</item>
+        <item quantity="other">%1$d விமான நிறுவனங்கள்</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d நிறுத்தம்</item>
+        <item quantity="other">%1$d நிறுத்தங்கள்</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d நிறுத்தங்கள்</item>
+    </plurals>
+    <plurals name="hatch_image_options_choose_images">
+        <item quantity="one">%1$d படத்தைத் தேர்வு செய்யவும்</item>
+        <item quantity="other">%1$d படங்களைத் தேர்வுசெய்க</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">விருப்பத்தேர்வு %1$s</item>
+        <item quantity="other">விருப்பத்தேர்வுகள் %1$s</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d நாட்களுக்கு இலவசத் திருப்பியனுப்புதல்கள்</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d நாள் திருப்பியனுப்புதல்கள்</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">தற்காலிகக் கார்டு %1$d மணிநேரத்தில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d தயாரிப்பு</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="hatch_rental_car_count">
+        <item quantity="other">%1$d கார்கள்</item>
+    </plurals>
+    <plurals name="hatch_rental_car_large_bags">
+        <item quantity="one">%1$d பெரிய பை</item>
+        <item quantity="other">%1$d பெரிய பைகள்</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_km">
+        <item quantity="one">%1$s கிமீ சேர்க்கப்பட்டுள்ளது</item>
+        <item quantity="other">%1$s கி.மீ சேர்க்கப்பட்டுள்ளது</item>
+    </plurals>
+    <plurals name="hatch_rental_car_limited_mileage_mi">
+        <item quantity="other">%1$s மைல் சேர்க்கப்பட்டது</item>
+    </plurals>
+    <plurals name="hatch_rental_car_seats">
+        <item quantity="other">%1$d இருக்கைகள்</item>
+    </plurals>
+    <plurals name="hatch_rental_car_see_all">
+        <item quantity="one">எல்லாக் காரையும் காண்க (%1$d)</item>
+        <item quantity="other">எல்லாக் கார்களையும் காண்க (%1$d)</item>
+    </plurals>
+    <plurals name="hatch_rental_car_small_bags">
+        <item quantity="one">%1$d சிறிய பை</item>
+        <item quantity="other">%1$d சிறிய பைகள்</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d பொருள்</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">எல்லாம் பின்தொடர்க (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">பின்தொடர்க (%1$d)</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">ஒவ்வொரு %1$d மணிநேரமும்</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">%1$d நிமிடங்களுக்கு ஒருமுறை</item>
+        <item quantity="other">ஒவ்வொரு %1$d நிமிடங்களுக்கும்</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">ஒவ்வொரு %1$d வினாடிக்கும்</item>
+        <item quantity="other">%1$d வினாடிகளுக்கு ஒருமுறை</item>
+    </plurals>
+</resources>

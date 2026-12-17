@@ -1,0 +1,68 @@
+.class public final synthetic LX/0laI;
+.super LX/019H;
+.source ""
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# static fields
+.field public static final A00:LX/0laI;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0laI;
+
+    invoke-direct {v0}, LX/0laI;-><init>()V
+
+    sput-object v0, LX/0laI;->A00:LX/0laI;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 6
+
+    const-class v2, LX/0WLt;
+
+    const-string v4, "<init>(Lcom/instagram/share/facebook/upsell/config/metadata/NoticeDisplayParams;)V"
+
+    const/4 v5, 0x0
+
+    const/4 v1, 0x1
+
+    const-string v3, "<init>"
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, LX/019H;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, LX/0Bm3;
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0}, LX/019I;->A0b(Ljava/lang/Object;I)V
+
+    new-instance v1, LX/0WLt;
+
+    invoke-direct {v1, p1}, LX/0aPL;-><init>(LX/0Bm3;)V
+
+    iput-boolean v0, v1, LX/0WLx;->A00:Z
+
+    iput-boolean v0, v1, LX/0WLx;->A01:Z
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+.end method
