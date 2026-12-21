@@ -11,17 +11,39 @@ def initialze(apk_filename):
 
 def decode(apk_filename):
     print(os.getcwd())
-    subprocess.run("apktool d ./store/"+apk_filename, shell=True)
+    result = subprocess.run("apktool d ./store/" + apk_filename + " -o ./" + apk_filename[:-4], shell=True)
+    #check decoding actually succeeded
+    if result.returncode != 0:
+        raise RuntimeError("APK decoding failed")
     print("[+] Decoded")
 
 def build(apk_filename):
     print(os.getcwd())
-    subprocess.run("apktool b  -use-aapt2 ./"+apk_filename[:-4], shell=True)
+    result = subprocess.run(
+        ["apktool", "b", "./" + apk_filename[:-4]],
+        check=True
+    )
     print("[+] Built")
-
+    
 def sign(apk_filename):
     print(os.getcwd())
-    subprocess.run("zipalign -f -p 4 ./"+str(apk_filename[:-4])+"/dist/"+str(apk_filename)+" ./"+str(apk_filename[:-4])+"/dist/"+str(apk_filename[:-4])+"-aligned.apk", shell=True, check=True)
-    subprocess.run("apksigner sign --ks release-key.keystore -ks-pass pass:23599331 --key-pass pass:23599331 ./"+str(apk_filename[:-4])+"/dist/"+str(apk_filename[:-4])+"-aligned.apk", shell=True, check=True)
+
+    apk_path = "./" + apk_filename[:-4] + "/dist/"
+    original_apk = apk_path + apk_filename
+    aligned_apk = apk_path + apk_filename[:-4] + "-aligned.apk"
+
+    subprocess.run(
+        ["zipalign", "-f", "-p", "4", original_apk, aligned_apk],
+        check=True
+    )
+
+    subprocess.run([
+        "apksigner", "sign",
+        "--ks", "release-key.keystore",
+        "--ks-pass", "file:.secrets/keystore-password",
+        "--key-pass", "file:.secrets/key-password",
+        aligned_apk
+    ], check=True)
+
     print("[+] Signed")
-    print("[>] Exported: ./"+str(apk_filename[:-4])+"/dist/"+str(apk_filename[:-4])+"-aligned.apk")
+    print("[>] Exported: " + aligned_apk)

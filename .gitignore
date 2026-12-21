@@ -7,3 +7,7 @@ __pycache__/
 *.log
 # APK files
 prototype/store/*.apk
+prototype/instagram-458-0-0-0-143
+# Signing credentials
+prototype/.secrets/
+prototype/release-key.keystore
