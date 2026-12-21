@@ -1,9 +1,0 @@
-.class public final LX/0m0U;
-.super LX/01XU;
-.source ""
-
-
-# instance fields
-.field public A00:Landroid/widget/TextView;
-
-.field public A01:Lcom/instagram/common/ui/base/IgSimpleImageView;

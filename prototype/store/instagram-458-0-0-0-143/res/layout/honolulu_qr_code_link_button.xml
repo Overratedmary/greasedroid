@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<merge
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:id="@id/qr_code_link_button_glyph" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/link_outline_24" android:tint="@android:color/white" android:importantForAccessibility="no" android:layout_marginEnd="8.0dp" />
-    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/qr_code_link_button_host" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:hyphenationFrequency="none" />
-    <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/qr_code_link_button_path" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:importantForAccessibility="no" />
-</merge>

@@ -1,8 +1,0 @@
-.class public interface abstract LX/0ShH;
-.super Ljava/lang/Object;
-.source ""
-
-
-# virtual methods
-.method public abstract Ac1(LX/0T94;)V
-.end method

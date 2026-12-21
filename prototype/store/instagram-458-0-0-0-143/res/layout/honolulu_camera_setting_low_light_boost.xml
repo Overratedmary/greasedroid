@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:id="@id/camera_settings_low_light_boost_main_layout" android:visibility="gone" style="@style/CameraSettingsSwitchRow"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout style="@style/CameraSettingsSwitchRowTexts">
-        <TextView android:text="@string/APKTOOL_RENAMED_0x7f13007c" style="@style/CameraSettingsSwitchRowTitle" />
-        <TextView android:text="@string/APKTOOL_RENAMED_0x7f13007b" style="@style/CameraSettingsSwitchRowDescription" />
-    </LinearLayout>
-    <Switch android:id="@id/camera_settings_low_light_boost_switch" style="@style/CameraSettingsSwitch" />
-</LinearLayout>

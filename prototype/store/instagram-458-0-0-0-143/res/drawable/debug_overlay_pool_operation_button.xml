@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<selector
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:state_pressed="true" android:drawable="@color/honolulu_layout_line" />
-    <item android:state_focused="true" android:drawable="@color/honolulu_layout_line" />
-    <item android:drawable="@color/bds_white_20_transparent" />
-</selector>

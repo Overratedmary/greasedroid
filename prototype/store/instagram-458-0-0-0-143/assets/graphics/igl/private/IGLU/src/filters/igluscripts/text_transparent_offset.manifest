@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 1,
-  "sdkVersion": 1,
-  "identifier": "text_transparent_offset",
-  "displayName": "Knockout",
-  "description": "Text effect with knockout",
-  "iglu": {}
-}

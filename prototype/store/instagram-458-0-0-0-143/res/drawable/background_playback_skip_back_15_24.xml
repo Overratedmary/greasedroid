@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<layer-list
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:gravity="fill" android:height="24.0dp" android:width="24.0dp">
-        <bitmap android:gravity="fill" android:src="@drawable/instagram_icons_exceptions_skip_back_15_outline_48" />
-    </item>
-</layer-list>

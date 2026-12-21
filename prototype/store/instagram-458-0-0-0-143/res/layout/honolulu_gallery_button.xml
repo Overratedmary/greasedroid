@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:layout_gravity="start" android:id="@id/gallery_open_button_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/birthday_media_selection_thumbnail_tray" android:layout_height="match_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageButton android:id="@id/gallery_button_empty" android:background="@android:color/transparent" android:padding="0.0dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/honolulu_photo_filled_26" android:scaleType="matrix" android:tint="@android:color/white" />
-    <FrameLayout android:layout_gravity="center" android:id="@id/latest_thumbnails_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/audio_pill_music_preview_button_width" android:layout_height="@dimen/audio_pill_music_preview_button_width" />
-</FrameLayout>

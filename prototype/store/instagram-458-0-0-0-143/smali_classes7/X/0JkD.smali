@@ -1,7 +1,0 @@
-.class public final LX/0JkD;
-.super LX/0OBs;
-.source ""
-
-
-# instance fields
-.field public A00:I

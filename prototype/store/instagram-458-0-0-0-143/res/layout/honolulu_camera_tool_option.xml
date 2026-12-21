@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.instagram.honolulu.toolbar.ToolOptionButton android:background="@null" android:padding="@dimen/afi_controller_pill_bottom_margin" android:layout_width="@dimen/add_to_story_dual_destination_share_sheet_avatar_icon_size" android:layout_height="@dimen/add_to_story_dual_destination_share_sheet_avatar_icon_size" android:scaleType="fitCenter" android:tint="@color/camera_tool_option_tint" android:tintMode="src_atop"
-  xmlns:android="http://schemas.android.com/apk/res/android" />
